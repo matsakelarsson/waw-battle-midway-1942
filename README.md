@@ -82,3 +82,7 @@ carriers' manoeuvres under attack, and the aircraft's routes between the
 places and times the reports give; the Hornet group's course (265° drawn,
 Mitscher's 239° in the notes). Points that are estimates say so in their
 notes.
+
+## Licence
+
+GPL-3.0 (LICENSE), with the attribution terms in NOTICE.md.
