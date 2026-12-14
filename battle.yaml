@@ -3570,7 +3570,7 @@ units:
     commander: parks
     track:
       - { t: "1942-06-04T05:58", at: [-177.33300, 28.20900], facing: 315, frontage_m: 400, depth_m: 400, state: moving, note: "8 F2A-3s and 5 F4F-3s vectored to 320° (airops A8)." }
-      - { t: "1942-06-04T06:16", at: [-177.76054, 28.58382], facing: 133, frontage_m: 400, depth_m: 400, state: engaged, note: "From 14,000 ft they see the Vals 2,000 ft below and dive in (airops A8)." }
+      - { t: "1942-06-04T06:16", at: [-177.75826, 28.58235], facing: 133, frontage_m: 400, depth_m: 400, state: engaged, note: "From 14,000 ft they see the Vals 2,000 ft below and dive in (airops A8)." }
       - { t: "1942-06-04T06:22", at: [-177.62749, 28.47641], facing: 136, frontage_m: 400, depth_m: 400, state: engaged, strength: 9, note: "Parks shot down 30 miles north-west of Midway (people.md)." }
       - { t: "1942-06-04T06:32", at: [-177.43936, 28.30730], facing: 166, frontage_m: 400, depth_m: 400, state: engaged, strength: 6 }
       - { t: "1942-06-04T06:50", at: [-177.42183, 28.24369], facing: 114, frontage_m: 400, depth_m: 400, state: moving }
@@ -3590,8 +3590,8 @@ units:
       - { t: "1942-06-04T06:10", at: [-177.45546, 28.31508], facing: 225, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T06:13", at: [-177.49693, 28.27889], facing: 315, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T06:16", at: [-177.53840, 28.31508], facing: 45, frontage_m: 400, depth_m: 400, state: moving }
-      - { t: "1942-06-04T06:19", at: [-177.49693, 28.35126], facing: 130, frontage_m: 400, depth_m: 400, state: moving }
-      - { t: "1942-06-04T06:26", at: [-177.47147, 28.33271], facing: 151, frontage_m: 400, depth_m: 400, state: engaged, note: "Committed from 17,000 ft: \"5 divisions of from 5 to 9 planes each\" (people.md)." }
+      - { t: "1942-06-04T06:19", at: [-177.49693, 28.35126], facing: 131, frontage_m: 400, depth_m: 400, state: moving }
+      - { t: "1942-06-04T06:26", at: [-177.47142, 28.33180], facing: 151, frontage_m: 400, depth_m: 400, state: engaged, note: "Committed from 17,000 ft: \"5 divisions of from 5 to 9 planes each\" (people.md)." }
       - { t: "1942-06-04T06:36", at: [-177.42942, 28.26565], facing: 194, frontage_m: 400, depth_m: 400, state: engaged, strength: 5, note: "Of 26 fighters 15 are lost; 10 or 11 come back, 2 fit to fly (airops A8)." }
       - { t: "1942-06-04T06:50", at: [-177.44189, 28.22164], facing: 98, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T07:24", at: [-177.33300, 28.20900], facing: 98, frontage_m: 400, depth_m: 400, state: moving }
@@ -3818,9 +3818,9 @@ units:
       - { t: "1942-06-04T07:52", at: [-176.60529, 31.10815], facing: 56, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T07:55", at: [-176.54289, 31.14506], facing: 265, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T09:42", at: [-180.30026, 30.85822], facing: 134, frontage_m: 400, depth_m: 400, state: moving }
-      - { t: "1942-06-04T10:40", at: [-178.42946, 29.30250], facing: 134, frontage_m: 400, depth_m: 400, state: moving }
-      - { t: "1942-06-04T10:45", at: [-178.26961, 29.16884], facing: 134, frontage_m: 400, depth_m: 400, state: destroyed, strength: 0, note: "Out of fuel, all ten ditch \"on a line running 320° from Midway\"; five pilots rescued (airops C1)." }
-      - { t: "1942-06-04T11:00", at: [-178.26961, 29.16884], facing: 134, frontage_m: 400, depth_m: 400, state: gone }
+      - { t: "1942-06-04T10:40", at: [-178.43544, 29.29912], facing: 133, frontage_m: 400, depth_m: 400, state: moving }
+      - { t: "1942-06-04T10:45", at: [-178.27406, 29.16587], facing: 133, frontage_m: 400, depth_m: 400, state: destroyed, strength: 0, note: "Out of fuel, all ten ditch \"on a line running 320° from Midway\"; five pilots rescued (airops C1)." }
+      - { t: "1942-06-04T11:00", at: [-178.27406, 29.16587], facing: 133, frontage_m: 400, depth_m: 400, state: gone }
   - id: vb-8-midway
     side: us
     name: "VB-8 from Midway"
@@ -3866,9 +3866,9 @@ units:
     commander: gray
     track:
       - { t: "1942-06-04T07:50", at: [-176.49014, 31.12377], facing: 264, frontage_m: 400, depth_m: 400, state: moving, note: "Ten F4F-4s (airops C5)." }
-      - { t: "1942-06-04T08:14", at: [-177.14707, 31.06452], facing: 235, frontage_m: 400, depth_m: 400, state: moving, note: "S-turning high over a torpedo squadron they take for VT-6: it is VT-8 (airops C5)." }
-      - { t: "1942-06-04T08:40", at: [-177.97199, 30.55495], facing: 235, frontage_m: 400, depth_m: 400, state: moving }
-      - { t: "1942-06-04T09:10", at: [-178.92382, 29.96699], facing: 265, frontage_m: 400, depth_m: 400, state: moving, note: "Sees the carriers from about 20,000 ft (people.md)." }
+      - { t: "1942-06-04T08:14", at: [-177.14938, 31.06149], facing: 235, frontage_m: 400, depth_m: 400, state: moving, note: "S-turning high over a torpedo squadron they take for VT-6: it is VT-8 (airops C5)." }
+      - { t: "1942-06-04T08:40", at: [-177.97398, 30.55284], facing: 235, frontage_m: 400, depth_m: 400, state: moving }
+      - { t: "1942-06-04T09:10", at: [-178.92544, 29.96594], facing: 265, frontage_m: 400, depth_m: 400, state: moving, note: "Sees the carriers from about 20,000 ft (people.md)." }
       - { t: "1942-06-04T09:14", at: [-179.23266, 29.94475], facing: 160, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T09:18", at: [-179.18821, 29.83715], facing: 262, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T09:22", at: [-179.29570, 29.82410], facing: 0, frontage_m: 400, depth_m: 400, state: moving }
@@ -4016,7 +4016,7 @@ units:
       - { t: "1942-06-04T08:53", at: [-176.50512, 31.28633], facing: 44, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T08:55", at: [-176.46376, 31.32356], facing: 146, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T08:57", at: [-176.42240, 31.27033], facing: 235, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T09:45", at: [-178.41785, 30.06453], facing: 216, frontage_m: 500, depth_m: 500, state: moving }
+      - { t: "1942-06-04T09:45", at: [-178.42006, 30.06311], facing: 216, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T10:00", at: [-178.73026, 29.68705], facing: 1, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T10:12", at: [-178.71268, 30.32406], facing: 265, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T10:20", at: [-178.97859, 30.30437], facing: 180, frontage_m: 500, depth_m: 500, state: moving, note: "From 14,500 ft out of the sun (airops C6)." }
@@ -4048,9 +4048,9 @@ units:
     commander: thach
     track:
       - { t: "1942-06-04T09:05", at: [-176.50924, 31.25171], facing: 234, frontage_m: 400, depth_m: 400, state: moving, note: "Thach and five others to cover VT-3 (airops C6)." }
-      - { t: "1942-06-04T10:00", at: [-178.92908, 29.71637], facing: 353, frontage_m: 400, depth_m: 400, state: moving, note: "Over VT-3 at 2,500-6,000 ft (airops C6; where they caught up an estimate)." }
-      - { t: "1942-06-04T10:05", at: [-178.96038, 29.92748], facing: 2, frontage_m: 400, depth_m: 400, state: engaged, note: "15-20 Zeros; Thach's pairs weave for the first time in combat (airops C6)." }
-      - { t: "1942-06-04T10:14", at: [-178.94928, 30.21413], facing: 40, frontage_m: 400, depth_m: 400, state: engaged, strength: 5, note: "Ens. Bassett shot down (people.md)." }
+      - { t: "1942-06-04T10:00", at: [-178.93325, 29.71888], facing: 354, frontage_m: 400, depth_m: 400, state: moving, note: "Over VT-3 at 2,500-6,000 ft (airops C6; where they caught up an estimate)." }
+      - { t: "1942-06-04T10:05", at: [-178.95953, 29.92802], facing: 2, frontage_m: 400, depth_m: 400, state: engaged, note: "15-20 Zeros; Thach's pairs weave for the first time in combat (airops C6)." }
+      - { t: "1942-06-04T10:14", at: [-178.95020, 30.21346], facing: 40, frontage_m: 400, depth_m: 400, state: engaged, strength: 5, note: "Ens. Bassett shot down (people.md)." }
       - { t: "1942-06-04T10:22", at: [-178.90634, 30.25860], facing: 62, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T11:00", at: [-177.34237, 30.97559], facing: 70, frontage_m: 400, depth_m: 400, state: moving, strength: 4, note: "One, its pilot wounded, goes to Hornet and crash-lands (airops C6)." }
       - { t: "1942-06-04T11:14", at: [-177.00666, 31.08080], facing: 249, frontage_m: 400, depth_m: 400, state: moving, note: "Four land on Yorktown: about 11:00 by her report, written from memory (airops C6; people.md)." }
@@ -4108,8 +4108,8 @@ units:
       - { t: "1942-06-04T06:55", at: [-179.75007, 30.28434], facing: 207, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T06:59", at: [-179.80041, 30.19775], facing: 312, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:03", at: [-179.85075, 30.23780], facing: 121, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T07:06", at: [-179.70649, 30.16095], facing: 325, frontage_m: 500, depth_m: 500, state: engaged, strength: 9, note: "Kaga's six more are up; against the B-26s (forces.md 4.1; airops A6)." }
-      - { t: "1942-06-04T07:10", at: [-179.76000, 30.22842], facing: 169, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T07:06", at: [-179.70609, 30.16067], facing: 328, frontage_m: 500, depth_m: 500, state: engaged, strength: 9, note: "Kaga's six more are up; against the B-26s (forces.md 4.1; airops A6)." }
+      - { t: "1942-06-04T07:10", at: [-179.75817, 30.23380], facing: 170, frontage_m: 500, depth_m: 500, state: engaged }
       - { t: "1942-06-04T07:14", at: [-179.73605, 30.12445], facing: 91, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:18", at: [-179.62992, 30.12216], facing: 232, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:22", at: [-179.70508, 30.07065], facing: 352, frontage_m: 500, depth_m: 500, state: moving }
@@ -4120,9 +4120,9 @@ units:
       - { t: "1942-06-04T07:42", at: [-179.62554, 30.04793], facing: 83, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:46", at: [-179.50517, 30.06154], facing: 154, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:50", at: [-179.44985, 29.96192], facing: 237, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T07:54", at: [-179.52428, 29.91906], facing: 92, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T07:58", at: [-179.43322, 29.91641], facing: 328, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "Against Henderson's SBDs (airops A7)." }
-      - { t: "1942-06-04T08:08", at: [-179.48943, 29.99455], facing: 199, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T07:54", at: [-179.52428, 29.91906], facing: 91, frontage_m: 500, depth_m: 500, state: moving }
+      - { t: "1942-06-04T07:58", at: [-179.43273, 29.91709], facing: 329, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "Against Henderson's SBDs (airops A7)." }
+      - { t: "1942-06-04T08:08", at: [-179.49492, 30.00696], facing: 195, frontage_m: 500, depth_m: 500, state: engaged }
       - { t: "1942-06-04T08:12", at: [-179.53316, 29.88347], facing: 284, frontage_m: 500, depth_m: 500, state: moving, strength: 15, note: "More from Kaga at 08:15 and 08:30 (forces.md 4.1)." }
       - { t: "1942-06-04T08:16", at: [-179.56395, 29.89017], facing: 12, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T08:20", at: [-179.54316, 29.97239], facing: 102, frontage_m: 500, depth_m: 500, state: moving }
@@ -4140,12 +4140,12 @@ units:
       - { t: "1942-06-04T09:08", at: [-179.43706, 29.92022], facing: 94, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T09:12", at: [-179.31284, 29.91335], facing: 175, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T09:16", at: [-179.30489, 29.83069], facing: 61, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T09:20", at: [-179.10163, 29.92729], facing: 317, frontage_m: 500, depth_m: 500, state: engaged, strength: 18, note: "Kaga and Akagi send more up against VT-8 (airops B2)." }
-      - { t: "1942-06-04T09:34", at: [-179.15971, 29.98107], facing: 162, frontage_m: 500, depth_m: 500, state: engaged }
-      - { t: "1942-06-04T09:40", at: [-179.11157, 29.85084], facing: 355, frontage_m: 500, depth_m: 500, state: engaged, strength: 20, note: "About 25 Zeros on VT-6 (airops B2)." }
-      - { t: "1942-06-04T09:56", at: [-179.13248, 30.04089], facing: 122, frontage_m: 500, depth_m: 500, state: engaged }
-      - { t: "1942-06-04T10:06", at: [-178.95685, 29.94513], facing: 356, frontage_m: 500, depth_m: 500, state: engaged, strength: 21, note: "Over to VT-3 (airops B2)." }
-      - { t: "1942-06-04T10:18", at: [-178.98001, 30.24173], facing: 179, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T09:20", at: [-179.10072, 29.92759], facing: 316, frontage_m: 500, depth_m: 500, state: engaged, strength: 18, note: "Kaga and Akagi send more up against VT-8 (airops B2)." }
+      - { t: "1942-06-04T09:34", at: [-179.15994, 29.98172], facing: 161, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T09:40", at: [-179.10837, 29.84855], facing: 354, frontage_m: 500, depth_m: 500, state: engaged, strength: 20, note: "About 25 Zeros on VT-6 (airops B2)." }
+      - { t: "1942-06-04T09:56", at: [-179.13080, 30.04277], facing: 122, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T10:06", at: [-178.95610, 29.94584], facing: 356, frontage_m: 500, depth_m: 500, state: engaged, strength: 21, note: "Over to VT-3 (airops B2)." }
+      - { t: "1942-06-04T10:18", at: [-178.98018, 30.24105], facing: 179, frontage_m: 500, depth_m: 500, state: engaged }
       - { t: "1942-06-04T10:21", at: [-178.97637, 30.06105], facing: 296, frontage_m: 500, depth_m: 500, state: engaged, note: "Low and south-east of the carriers as the dive bombers come down (airops B2)." }
       - { t: "1942-06-04T10:28", at: [-179.06985, 30.10124], facing: 2, frontage_m: 500, depth_m: 500, state: moving, strength: 18, note: "Akagi and Kaga hit; nowhere to land (forces.md 4.1)." }
       - { t: "1942-06-04T10:34", at: [-179.05730, 30.42148], facing: 129, frontage_m: 500, depth_m: 500, state: moving }
@@ -4191,9 +4191,9 @@ units:
       - { t: "1942-06-04T06:52", at: [-179.83932, 30.42845], facing: 136, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T06:56", at: [-179.74451, 30.34185], facing: 207, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:00", at: [-179.79485, 30.25526], facing: 312, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T07:04", at: [-179.84519, 30.29531], facing: 144, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T07:08", at: [-179.78520, 30.22320], facing: 323, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "Against Fieberling's TBFs; Sōryū has put up three more (airops A5; forces.md 4.1)." }
-      - { t: "1942-06-04T07:12", at: [-179.82991, 30.27444], facing: 164, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T07:04", at: [-179.84519, 30.29531], facing: 143, frontage_m: 500, depth_m: 500, state: moving }
+      - { t: "1942-06-04T07:08", at: [-179.78398, 30.22332], facing: 322, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "Against Fieberling's TBFs; Sōryū has put up three more (airops A5; forces.md 4.1)." }
+      - { t: "1942-06-04T07:12", at: [-179.82961, 30.27440], facing: 164, frontage_m: 500, depth_m: 500, state: engaged }
       - { t: "1942-06-04T07:16", at: [-179.79689, 30.17658], facing: 91, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:20", at: [-179.61880, 30.17385], facing: 232, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:24", at: [-179.69396, 30.12234], facing: 352, frontage_m: 500, depth_m: 500, state: moving }
@@ -4203,11 +4203,11 @@ units:
       - { t: "1942-06-04T07:40", at: [-179.60466, 30.03358], facing: 353, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:44", at: [-179.61406, 30.10394], facing: 83, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T07:48", at: [-179.49369, 30.11755], facing: 154, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T07:52", at: [-179.43836, 30.01794], facing: 167, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T07:56", at: [-179.39885, 29.87334], facing: 335, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "Against Henderson's SBDs over Hiryū (airops A7)." }
-      - { t: "1942-06-04T08:10", at: [-179.46080, 29.98911], facing: 214, frontage_m: 500, depth_m: 500, state: engaged }
-      - { t: "1942-06-04T08:22", at: [-179.49866, 29.94087], facing: 91, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "Against Norris's SB2Us (airops A7)." }
-      - { t: "1942-06-04T08:30", at: [-179.45775, 29.94041], facing: 232, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T07:52", at: [-179.43836, 30.01794], facing: 166, frontage_m: 500, depth_m: 500, state: moving }
+      - { t: "1942-06-04T07:56", at: [-179.39696, 29.87361], facing: 335, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "Against Henderson's SBDs over Hiryū (airops A7)." }
+      - { t: "1942-06-04T08:10", at: [-179.46315, 29.99517], facing: 208, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T08:22", at: [-179.49673, 29.93962], facing: 63, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "Against Norris's SB2Us (airops A7)." }
+      - { t: "1942-06-04T08:30", at: [-179.46072, 29.95543], facing: 218, frontage_m: 500, depth_m: 500, state: engaged }
       - { t: "1942-06-04T08:34", at: [-179.49949, 29.91157], facing: 284, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T08:38", at: [-179.53027, 29.91826], facing: 12, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T08:42", at: [-179.50948, 30.00049], facing: 102, frontage_m: 500, depth_m: 500, state: moving }
@@ -4220,15 +4220,15 @@ units:
       - { t: "1942-06-04T09:10", at: [-179.44020, 29.89792], facing: 19, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T09:14", at: [-179.40284, 29.99252], facing: 94, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T09:18", at: [-179.27861, 29.98564], facing: 110, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T09:22", at: [-179.11679, 29.93425], facing: 327, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "On VT-8 (airops C2)." }
-      - { t: "1942-06-04T09:36", at: [-179.16505, 29.99787], facing: 128, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T09:22", at: [-179.11625, 29.93451], facing: 326, frontage_m: 500, depth_m: 500, state: engaged, strength: 12, note: "On VT-8 (airops C2)." }
+      - { t: "1942-06-04T09:36", at: [-179.16461, 29.99792], facing: 128, frontage_m: 500, depth_m: 500, state: engaged }
       - { t: "1942-06-04T09:40", at: [-179.12071, 29.96761], facing: 356, frontage_m: 500, depth_m: 500, state: moving, strength: 15, note: "Sōryū launches three more at 09:45 (forces.md 4.1)." }
       - { t: "1942-06-04T09:44", at: [-179.13154, 30.10159], facing: 108, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T09:48", at: [-179.02410, 30.07103], facing: 209, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T09:52", at: [-179.05846, 30.01779], facing: 325, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T09:56", at: [-179.11513, 30.08803], facing: 148, frontage_m: 500, depth_m: 500, state: moving }
-      - { t: "1942-06-04T10:04", at: [-178.95705, 29.86823], facing: 357, frontage_m: 500, depth_m: 500, state: engaged, strength: 18, note: "Against VT-3: more from Sōryū at 10:00 and 10:15 (forces.md 4.1)." }
-      - { t: "1942-06-04T10:18", at: [-178.98001, 30.24173], facing: 156, frontage_m: 500, depth_m: 500, state: engaged }
+      - { t: "1942-06-04T10:04", at: [-178.96044, 29.86928], facing: 357, frontage_m: 500, depth_m: 500, state: engaged, strength: 18, note: "Against VT-3: more from Sōryū at 10:00 and 10:15 (forces.md 4.1)." }
+      - { t: "1942-06-04T10:18", at: [-178.98018, 30.24105], facing: 156, frontage_m: 500, depth_m: 500, state: engaged }
       - { t: "1942-06-04T10:21", at: [-178.93110, 30.14494], facing: 330, frontage_m: 500, depth_m: 500, state: engaged, note: "Low and south-east as the dive bombers come down (airops B2)." }
       - { t: "1942-06-04T10:28", at: [-178.98708, 30.22867], facing: 342, frontage_m: 500, depth_m: 500, state: moving }
       - { t: "1942-06-04T10:32", at: [-179.04944, 30.39880], facing: 128, frontage_m: 500, depth_m: 500, state: moving }
@@ -4446,7 +4446,7 @@ units:
       - { t: "1942-06-04T11:43", at: [-177.00648, 30.92591], facing: 316, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T11:46", at: [-177.06736, 30.98109], facing: 59, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T11:49", at: [-176.96237, 31.03627], facing: 224, frontage_m: 400, depth_m: 400, state: moving }
-      - { t: "1942-06-04T11:58", at: [-177.19837, 30.82571], facing: 83, frontage_m: 400, depth_m: 400, state: engaged, note: "They meet Kobayashi's strike 15-20 miles out at 8,000-10,000 ft (airops C7)." }
+      - { t: "1942-06-04T11:58", at: [-177.19365, 30.82685], facing: 83, frontage_m: 400, depth_m: 400, state: engaged, note: "They meet Kobayashi's strike 15-20 miles out at 8,000-10,000 ft (airops C7)." }
       - { t: "1942-06-04T12:08", at: [-176.90958, 30.85545], facing: 295, frontage_m: 400, depth_m: 400, state: engaged }
       - { t: "1942-06-04T12:16", at: [-176.94575, 30.87028], facing: 101, frontage_m: 400, depth_m: 400, state: engaged }
       - { t: "1942-06-04T12:20", at: [-176.73601, 30.83437], facing: 133, frontage_m: 400, depth_m: 400, state: moving, note: "Yorktown stopped: they go to the other carriers (estimate)." }
@@ -4479,8 +4479,8 @@ units:
       - { t: "1942-06-04T14:23", at: [-176.67172, 30.77700], facing: 220, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T14:26", at: [-176.75862, 30.68708], facing: 314, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T14:29", at: [-176.84553, 30.75999], facing: 50, frontage_m: 400, depth_m: 400, state: moving }
-      - { t: "1942-06-04T14:32", at: [-176.74582, 30.83291], facing: 312, frontage_m: 400, depth_m: 400, state: moving }
-      - { t: "1942-06-04T14:36", at: [-176.83333, 30.90125], facing: 159, frontage_m: 400, depth_m: 400, state: engaged, note: "Meet Tomonaga's planes 10-14 miles out (airops C7)." }
+      - { t: "1942-06-04T14:32", at: [-176.74582, 30.83291], facing: 313, frontage_m: 400, depth_m: 400, state: moving }
+      - { t: "1942-06-04T14:36", at: [-176.83054, 30.90090], facing: 159, frontage_m: 400, depth_m: 400, state: engaged, note: "Meet Tomonaga's planes 10-14 miles out (airops C7)." }
       - { t: "1942-06-04T14:46", at: [-176.75991, 30.73673], facing: 107, frontage_m: 400, depth_m: 400, state: engaged, strength: 10, note: "Enterprise takes over all fighter direction at 14:44 (airops C7)." }
       - { t: "1942-06-04T14:50", at: [-176.61279, 30.69837], facing: 100, frontage_m: 400, depth_m: 400, state: moving }
       - { t: "1942-06-04T15:15", at: [-175.98096, 30.59983], facing: 64, frontage_m: 400, depth_m: 400, state: moving }
@@ -4693,6 +4693,7 @@ units:
     track:
       - { t: "1942-06-05T14:10", at: [-177.37200, 28.21100], facing: 319, frontage_m: 300, depth_m: 300, state: moving, note: "A PBY out from Midway (estimate of the hour)." }
       - { t: "1942-06-05T15:40", at: [-179.16240, 30.01810], facing: 139, frontage_m: 300, depth_m: 300, state: moving, note: "Picks up Ens. Gay, over 30 hours in the water (airops C2)." }
+      - { t: "1942-06-05T15:48", at: [-179.16240, 30.01810], facing: 139, frontage_m: 300, depth_m: 300, state: moving, note: "On the water while Gay is taken aboard, then up for Midway (the minutes are an estimate)." }
       - { t: "1942-06-05T17:20", at: [-177.37200, 28.21100], facing: 139, frontage_m: 300, depth_m: 300, state: moving }
       - { t: "1942-06-05T17:22", at: [-177.37200, 28.21100], facing: 139, frontage_m: 300, depth_m: 300, state: gone }
 
@@ -4775,13 +4776,13 @@ people:
       - { t: "1942-06-04T09:06", with: hiryu }
       - { t: "1942-06-04T13:31", with: hiryu-2-b5n }
       - { t: "1942-06-04T14:43", with: hiryu-2-b5n }
-      - { t: "1942-06-04T14:44", at: [-176.71601, 30.71463] }
+      - { t: "1942-06-04T14:44", at: [-176.71387, 30.71381] }
     events:
       - { t: "1942-06-04T04:30", kind: command, text: "Leads 108 aircraft off for Midway.", at: [-180.69461, 31.10436] }
-      - { t: "1942-06-04T06:58", kind: action, text: "His plane hit; orders each squadron to act on its own.", at: [-177.79727, 28.52419] }
-      - { t: "1942-06-04T07:00", kind: action, text: "Signals: \"There is need for a second attack wave.\"", at: [-177.83155, 28.55552] }
+      - { t: "1942-06-04T06:58", kind: action, text: "His plane hit; orders each squadron to act on its own.", at: [-177.79782, 28.52561] }
+      - { t: "1942-06-04T07:00", kind: action, text: "Signals: \"There is need for a second attack wave.\"", at: [-177.83210, 28.55692] }
       - { t: "1942-06-04T13:31", kind: command, text: "Leads Hiryū's second strike.", at: [-178.75786, 30.81704] }
-      - { t: "1942-06-04T14:44", kind: killed, text: "Killed in the attack on Yorktown.", at: [-176.71601, 30.71463] }
+      - { t: "1942-06-04T14:44", kind: killed, text: "Killed in the attack on Yorktown.", at: [-176.71387, 30.71381] }
   - id: kobayashi
     name: "Kobayashi Michio"
     role: "Lieutenant, Hiryū's dive-bomber leader"
@@ -4790,10 +4791,10 @@ people:
       - { t: "1942-06-04T03:30", with: hiryu }
       - { t: "1942-06-04T10:54", with: hiryu-1-d3a }
       - { t: "1942-06-04T12:13", with: hiryu-1-d3a }
-      - { t: "1942-06-04T12:14", at: [-176.78784, 30.86670] }
+      - { t: "1942-06-04T12:14", at: [-176.78482, 30.86466] }
     events:
       - { t: "1942-06-04T10:54", kind: command, text: "Leads Hiryū's first strike.", at: [-179.08873, 30.45047] }
-      - { t: "1942-06-04T12:14", kind: killed, text: "Killed in the attack on Yorktown.", at: [-176.78784, 30.86670] }
+      - { t: "1942-06-04T12:14", kind: killed, text: "Killed in the attack on Yorktown.", at: [-176.78482, 30.86466] }
   - id: aoki
     name: "Aoki Taijirō"
     role: "Captain, commanding Akagi"
@@ -5006,9 +5007,9 @@ people:
       - { t: "1942-06-04T07:06", with: vs-6 }
       - { t: "1942-06-04T11:50", with: enterprise }
     events:
-      - { t: "1942-06-04T09:55", kind: action, text: "Sees Arashi and follows her course.", at: [-179.42999, 29.91818] }
-      - { t: "1942-06-04T10:22", kind: action, text: "Leads the dive on Kaga.", at: [-179.08286, 30.16869] }
-      - { t: "1942-06-04T10:25", kind: wounded, text: "Wounded in the shoulder by a Zero.", at: [-179.12212, 30.19638] }
+      - { t: "1942-06-04T09:55", kind: action, text: "Sees Arashi and follows her course.", at: [-179.42853, 29.92063] }
+      - { t: "1942-06-04T10:22", kind: action, text: "Leads the dive on Kaga.", at: [-179.08375, 30.16907] }
+      - { t: "1942-06-04T10:25", kind: wounded, text: "Wounded in the shoulder by a Zero.", at: [-179.12459, 30.19618] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.15000, 30.50457] }
   - id: best
     name: "Richard H. Best"
@@ -5021,9 +5022,9 @@ people:
       - { t: "1942-06-04T15:30", with: strike-gallaher }
       - { t: "1942-06-04T18:12", with: enterprise }
     events:
-      - { t: "1942-06-04T10:22", kind: action, text: "Pulls his section out to attack Akagi.", at: [-179.04683, 30.13638] }
-      - { t: "1942-06-04T10:26", kind: action, text: "His 1,000-lb bomb hits Akagi amidships.", at: [-179.03687, 30.18193] }
-      - { t: "1942-06-04T17:03", kind: action, text: "Dives on Hiryū.", at: [-178.45124, 31.56384] }
+      - { t: "1942-06-04T10:22", kind: action, text: "Pulls his section out to attack Akagi.", at: [-179.04760, 30.13717] }
+      - { t: "1942-06-04T10:26", kind: action, text: "His 1,000-lb bomb hits Akagi amidships.", at: [-179.03787, 30.18415] }
+      - { t: "1942-06-04T17:03", kind: action, text: "Dives on Hiryū.", at: [-178.44984, 31.56323] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.15000, 30.50457] }
   - id: gallaher
     name: "Wilmer E. Gallaher"
@@ -5036,8 +5037,8 @@ people:
       - { t: "1942-06-04T15:30", with: strike-gallaher }
       - { t: "1942-06-04T18:12", with: enterprise }
     events:
-      - { t: "1942-06-04T10:22", kind: action, text: "Leads VS-6 down on Kaga.", at: [-179.08286, 30.16869] }
-      - { t: "1942-06-04T17:03", kind: action, text: "His strike hits Hiryū four times.", at: [-178.45124, 31.56384] }
+      - { t: "1942-06-04T10:22", kind: action, text: "Leads VS-6 down on Kaga.", at: [-179.08375, 30.16907] }
+      - { t: "1942-06-04T17:03", kind: action, text: "His strike hits Hiryū four times.", at: [-178.44984, 31.56323] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.15000, 30.50457] }
   - id: kleiss
     name: "Norman J. Kleiss"
@@ -5050,8 +5051,8 @@ people:
       - { t: "1942-06-04T15:30", with: strike-gallaher }
       - { t: "1942-06-04T18:12", with: enterprise }
     events:
-      - { t: "1942-06-04T10:22", kind: action, text: "Hits Kaga forward.", at: [-179.08286, 30.16869] }
-      - { t: "1942-06-04T17:03", kind: action, text: "Dives on Hiryū.", at: [-178.45124, 31.56384] }
+      - { t: "1942-06-04T10:22", kind: action, text: "Hits Kaga forward.", at: [-179.08375, 30.16907] }
+      - { t: "1942-06-04T17:03", kind: action, text: "Dives on Hiryū.", at: [-178.44984, 31.56323] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.15000, 30.50457] }
   - id: waldron
     name: "John C. Waldron"
@@ -5061,10 +5062,10 @@ people:
       - { t: "1942-06-04T03:30", with: hornet }
       - { t: "1942-06-04T07:12", with: vt-8 }
       - { t: "1942-06-04T09:35", with: vt-8 }
-      - { t: "1942-06-04T09:36", at: [-179.16505, 29.99787] }
+      - { t: "1942-06-04T09:36", at: [-179.16461, 29.99792] }
     events:
-      - { t: "1942-06-04T08:12", kind: action, text: "Breaks away from Ring toward the enemy.", at: [-177.08361, 31.08562] }
-      - { t: "1942-06-04T09:36", kind: killed, text: "Killed attacking without fighter cover.", at: [-179.16505, 29.99787] }
+      - { t: "1942-06-04T08:12", kind: action, text: "Breaks away from Ring toward the enemy.", at: [-177.08595, 31.08252] }
+      - { t: "1942-06-04T09:36", kind: killed, text: "Killed attacking without fighter cover.", at: [-179.16461, 29.99792] }
   - id: gay
     name: "George H. Gay"
     role: "Ensign, VT-8"
@@ -5079,7 +5080,7 @@ people:
       - { t: "1942-06-05T17:19", with: pby-gay }
       - { t: "1942-06-05T17:20", at: [-177.37200, 28.21100] }
     events:
-      - { t: "1942-06-04T09:36", kind: action, text: "Drops his torpedo and pulls up over the carrier's deck.", at: [-179.16505, 29.99787] }
+      - { t: "1942-06-04T09:36", kind: action, text: "Drops his torpedo and pulls up over the carrier's deck.", at: [-179.16461, 29.99792] }
       - { t: "1942-06-04T09:39", kind: wounded, text: "Shot down among the carriers; hides under his seat cushion.", at: [-179.16240, 30.01810] }
       - { t: "1942-06-05T15:40", kind: action, text: "Picked up by a PBY after more than 30 hours.", at: [-179.16240, 30.01810] }
   - id: lindsey
@@ -5090,9 +5091,9 @@ people:
       - { t: "1942-06-04T03:30", with: enterprise }
       - { t: "1942-06-04T07:46", with: vt-6 }
       - { t: "1942-06-04T09:49", with: vt-6 }
-      - { t: "1942-06-04T09:50", at: [-179.15181, 29.97784] }
+      - { t: "1942-06-04T09:50", at: [-179.15130, 29.97796] }
     events:
-      - { t: "1942-06-04T09:50", kind: killed, text: "Shot down attacking Kaga.", at: [-179.15181, 29.97784] }
+      - { t: "1942-06-04T09:50", kind: killed, text: "Shot down attacking Kaga.", at: [-179.15130, 29.97796] }
   - id: massey
     name: "Lance E. Massey"
     role: "Lieutenant-commander, commanding VT-3"
@@ -5101,9 +5102,9 @@ people:
       - { t: "1942-06-04T03:30", with: yorktown }
       - { t: "1942-06-04T08:40", with: vt-3 }
       - { t: "1942-06-04T10:15", with: vt-3 }
-      - { t: "1942-06-04T10:16", at: [-178.96284, 30.23252] }
+      - { t: "1942-06-04T10:16", at: [-178.96290, 30.23075] }
     events:
-      - { t: "1942-06-04T10:16", kind: killed, text: "Shot down in flames a mile from the target.", at: [-178.96284, 30.23252] }
+      - { t: "1942-06-04T10:16", kind: killed, text: "Shot down in flames a mile from the target.", at: [-178.96290, 30.23075] }
   - id: thach
     name: "John S. Thach"
     role: "Lieutenant-commander, commanding VF-3"
@@ -5113,7 +5114,7 @@ people:
       - { t: "1942-06-04T09:05", with: vf-3 }
       - { t: "1942-06-04T11:16", with: yorktown }
     events:
-      - { t: "1942-06-04T10:05", kind: action, text: "Weaves his pairs against the Zeros.", at: [-178.96038, 29.92748] }
+      - { t: "1942-06-04T10:05", kind: action, text: "Weaves his pairs against the Zeros.", at: [-178.95878, 29.92749] }
       - { t: "1942-06-04T15:00", kind: leaves, text: "Leaves Yorktown as she is abandoned.", at: [-176.71456, 30.71401] }
   - id: leslie
     name: "Maxwell F. Leslie"
@@ -5124,7 +5125,7 @@ people:
       - { t: "1942-06-04T09:00", with: vb-3 }
       - { t: "1942-06-04T11:48", with: astoria }
     events:
-      - { t: "1942-06-04T10:25", kind: action, text: "Leads VB-3 down on Sōryū, without his bomb.", at: [-178.97859, 30.22295] }
+      - { t: "1942-06-04T10:25", kind: action, text: "Leads VB-3 down on Sōryū, without his bomb.", at: [-178.97773, 30.22317] }
       - { t: "1942-06-04T11:48", kind: action, text: "Ditches beside Astoria.", at: [-176.95800, 30.98463] }
       - { t: "1942-06-04T23:51", kind: leaves, text: "Leaves the map with TF 17.", at: [-174.65954, 30.44834] }
   - id: shumway
@@ -5138,7 +5139,7 @@ people:
       - { t: "1942-06-04T15:34", with: strike-shumway }
       - { t: "1942-06-04T18:30", with: enterprise }
     events:
-      - { t: "1942-06-04T17:02", kind: command, text: "Leads VB-3 onto Hiryū.", at: [-178.48391, 31.53992] }
+      - { t: "1942-06-04T17:02", kind: command, text: "Leads VB-3 onto Hiryū.", at: [-178.48503, 31.53823] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.15000, 30.50457] }
   - id: ring
     name: "Stanhope C. Ring"
@@ -5149,7 +5150,7 @@ people:
       - { t: "1942-06-04T07:00", with: vs-8 }
       - { t: "1942-06-04T11:35", with: hornet }
     events:
-      - { t: "1942-06-04T09:40", kind: action, text: "Turns back, having found nothing.", at: [-180.22822, 30.84556] }
+      - { t: "1942-06-04T09:40", kind: action, text: "Turns back, having found nothing.", at: [-180.22846, 30.84739] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.21220, 30.54076] }
   - id: mitchell
     name: "Samuel G. Mitchell"
@@ -5159,10 +5160,10 @@ people:
       - { t: "1942-06-04T03:30", with: hornet }
       - { t: "1942-06-04T07:00", with: vf-8 }
       - { t: "1942-06-04T10:44", with: vf-8 }
-      - { t: "1942-06-04T10:45", at: [-178.26961, 29.16884] }
+      - { t: "1942-06-04T10:45", at: [-178.27406, 29.16587] }
     events:
-      - { t: "1942-06-04T10:45", kind: action, text: "Ditches with all of VF-8, out of fuel.", at: [-178.26961, 29.16884] }
-      - { t: "1942-06-04T10:50", kind: leaves, text: "In the water; his fate is not followed here.", at: [-178.26961, 29.16884] }
+      - { t: "1942-06-04T10:45", kind: action, text: "Ditches with all of VF-8, out of fuel.", at: [-178.27406, 29.16587] }
+      - { t: "1942-06-04T10:50", kind: leaves, text: "In the water; his fate is not followed here.", at: [-178.27406, 29.16587] }
   - id: gray
     name: "James S. Gray"
     role: "Lieutenant, commanding VF-6"
@@ -5172,7 +5173,7 @@ people:
       - { t: "1942-06-04T07:50", with: vf-6 }
       - { t: "1942-06-04T10:57", with: enterprise }
     events:
-      - { t: "1942-06-04T09:10", kind: action, text: "Over the carriers, waiting for a call that never comes.", at: [-178.92382, 29.96699] }
+      - { t: "1942-06-04T09:10", kind: action, text: "Over the carriers, waiting for a call that never comes.", at: [-178.93751, 29.96736] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.15000, 30.50457] }
   - id: adams
     name: "Samuel Adams"
@@ -5183,7 +5184,7 @@ people:
       - { t: "1942-06-04T11:33", with: vs-5-adams }
       - { t: "1942-06-04T15:55", with: enterprise }
     events:
-      - { t: "1942-06-04T14:30", kind: action, text: "Finds Hiryū and reports her.", at: [-178.47013, 30.99705] }
+      - { t: "1942-06-04T14:30", kind: action, text: "Finds Hiryū and reports her.", at: [-178.47239, 30.99873] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.15000, 30.50457] }
   - id: stebbins
     name: "Edgar Stebbins"
@@ -5194,7 +5195,7 @@ people:
       - { t: "1942-06-04T16:03", with: strike-stebbins }
       - { t: "1942-06-04T18:59", with: hornet }
     events:
-      - { t: "1942-06-04T17:28", kind: action, text: "Attacks a battleship and a cruiser.", at: [-178.52339, 31.49541] }
+      - { t: "1942-06-04T17:28", kind: action, text: "Attacks a battleship and a cruiser.", at: [-178.52147, 31.49461] }
       - { t: "1942-06-05T23:09", kind: leaves, text: "Leaves the map with TF 16.", at: [-181.21220, 30.54076] }
   - id: simard
     name: "Cyril T. Simard"
@@ -5213,7 +5214,7 @@ people:
       - { t: "1942-06-04T08:31", with: pby-ady }
       - { t: "1942-06-04T08:32", at: [-177.37200, 28.21100] }
     events:
-      - { t: "1942-06-04T05:52", kind: action, text: "Reports two carriers and the main body.", at: [-180.08528, 30.41842] }
+      - { t: "1942-06-04T05:52", kind: action, text: "Reports two carriers and the main body.", at: [-180.08639, 30.45029] }
   - id: chase
     name: "William Chase"
     role: "Lieutenant, PBY 3V58"
@@ -5221,8 +5222,8 @@ people:
     track:
       - { t: "1942-06-04T04:15", with: pby-chase }
     events:
-      - { t: "1942-06-04T05:45", kind: action, text: "Reports many planes heading for Midway.", at: [-179.20264, 30.13405] }
-      - { t: "1942-06-04T07:16", kind: leaves, text: "Flies on out of the map.", at: [-181.06622, 32.09170] }
+      - { t: "1942-06-04T05:45", kind: action, text: "Reports many planes heading for Midway.", at: [-179.20368, 30.13515] }
+      - { t: "1942-06-04T07:16", kind: leaves, text: "Flies on out of the map.", at: [-181.06724, 32.09278] }
   - id: parks
     name: "Floyd B. Parks"
     role: "Major, commanding VMF-221"
@@ -5230,10 +5231,10 @@ people:
     track:
       - { t: "1942-06-04T05:58", with: vmf-parks }
       - { t: "1942-06-04T06:23", with: vmf-parks }
-      - { t: "1942-06-04T06:24", at: [-177.58986, 28.44259] }
+      - { t: "1942-06-04T06:24", at: [-177.58941, 28.44304] }
     events:
-      - { t: "1942-06-04T06:16", kind: action, text: "Dives on the Japanese formation.", at: [-177.76054, 28.58382] }
-      - { t: "1942-06-04T06:24", kind: killed, text: "Shot down north-west of Midway; killed.", at: [-177.58986, 28.44259] }
+      - { t: "1942-06-04T06:16", kind: action, text: "Dives on the Japanese formation.", at: [-177.75696, 28.58360] }
+      - { t: "1942-06-04T06:24", kind: killed, text: "Shot down north-west of Midway; killed.", at: [-177.58941, 28.44304] }
   - id: armistead
     name: "Kirk Armistead"
     role: "Captain, VMF-221"
@@ -5243,7 +5244,7 @@ people:
       - { t: "1942-06-04T07:25", with: vmf-armistead }
       - { t: "1942-06-04T07:26", at: [-177.33300, 28.20900] }
     events:
-      - { t: "1942-06-04T06:26", kind: action, text: "Attacks from 17,000 ft.", at: [-177.47147, 28.33271] }
+      - { t: "1942-06-04T06:26", kind: action, text: "Attacks from 17,000 ft.", at: [-177.47090, 28.33087] }
   - id: henderson
     name: "Lofton R. Henderson"
     role: "Major, commanding VMSB-241"
@@ -5251,9 +5252,9 @@ people:
     track:
       - { t: "1942-06-04T06:12", with: vmsb-henderson }
       - { t: "1942-06-04T07:59", with: vmsb-henderson }
-      - { t: "1942-06-04T08:00", at: [-179.46760, 29.95948] }
+      - { t: "1942-06-04T08:00", at: [-179.46711, 29.95761] }
     events:
-      - { t: "1942-06-04T08:00", kind: killed, text: "Shot down leading the glide attack.", at: [-179.46760, 29.95948] }
+      - { t: "1942-06-04T08:00", kind: killed, text: "Shot down leading the glide attack.", at: [-179.46711, 29.95761] }
   - id: norris
     name: "Benjamin W. Norris"
     role: "Major, VMSB-241 (SB2U-3s)"
@@ -5264,10 +5265,10 @@ people:
       - { t: "1942-06-04T09:58", at: [-177.33300, 28.20900] }
       - { t: "1942-06-04T19:05", with: vmsb-night-sb2u }
       - { t: "1942-06-04T22:04", with: vmsb-night-sb2u }
-      - { t: "1942-06-04T22:05", at: [-177.24295, 28.91682] }
+      - { t: "1942-06-04T22:05", at: [-177.24239, 28.91533] }
     events:
-      - { t: "1942-06-04T08:22", kind: action, text: "Glide-bombs Haruna.", at: [-179.49866, 29.94087] }
-      - { t: "1942-06-04T22:05", kind: killed, text: "Lost in the dark over the sea.", at: [-177.24295, 28.91682] }
+      - { t: "1942-06-04T08:22", kind: action, text: "Glide-bombs Haruna.", at: [-179.49673, 29.93962] }
+      - { t: "1942-06-04T22:05", kind: killed, text: "Lost in the dark over the sea.", at: [-177.24239, 28.91533] }
   - id: fleming
     name: "Richard E. Fleming"
     role: "Captain, VMSB-241"
@@ -5281,10 +5282,10 @@ people:
       - { t: "1942-06-04T22:29", at: [-177.33300, 28.20900] }
       - { t: "1942-06-05T07:01", with: vmsb-fleming-5 }
       - { t: "1942-06-05T08:07", with: vmsb-fleming-5 }
-      - { t: "1942-06-05T08:08", at: [-180.00191, 28.09554] }
+      - { t: "1942-06-05T08:08", at: [-179.99960, 28.09468] }
     events:
       - { t: "1942-06-04T22:27", kind: action, text: "Brings his plane home in the dark.", at: [-177.33300, 28.20900] }
-      - { t: "1942-06-05T08:08", kind: killed, text: "Shot down attacking Mikuma.", at: [-180.00191, 28.09554] }
+      - { t: "1942-06-05T08:08", kind: killed, text: "Shot down attacking Mikuma.", at: [-179.99960, 28.09468] }
   - id: tyler
     name: "Marshall A. Tyler"
     role: "Captain, VMSB-241"
@@ -5297,7 +5298,7 @@ people:
       - { t: "1942-06-05T09:16", with: vmsb-tyler-5 }
       - { t: "1942-06-05T09:17", at: [-177.33300, 28.20900] }
     events:
-      - { t: "1942-06-05T08:06", kind: action, text: "Dives on Mikuma from 10,000 ft.", at: [-179.97869, 28.09559] }
+      - { t: "1942-06-05T08:06", kind: action, text: "Dives on Mikuma from 10,000 ft.", at: [-179.97762, 28.09584] }
   - id: fieberling
     name: "Langdon K. Fieberling"
     role: "Lieutenant, VT-8 detachment"
@@ -5305,9 +5306,9 @@ people:
     track:
       - { t: "1942-06-04T06:00", with: vt8-tbf }
       - { t: "1942-06-04T07:11", with: vt8-tbf }
-      - { t: "1942-06-04T07:12", at: [-179.82991, 30.27444] }
+      - { t: "1942-06-04T07:12", at: [-179.82961, 30.27440] }
     events:
-      - { t: "1942-06-04T07:12", kind: killed, text: "Shot down attacking Hiryū.", at: [-179.82991, 30.27444] }
+      - { t: "1942-06-04T07:12", kind: killed, text: "Shot down attacking Hiryū.", at: [-179.82961, 30.27440] }
   - id: earnest
     name: "Albert K. Earnest"
     role: "Ensign, VT-8 detachment"
@@ -5327,7 +5328,7 @@ people:
       - { t: "1942-06-04T08:13", with: b26-collins }
       - { t: "1942-06-04T08:14", at: [-177.33300, 28.20900] }
     events:
-      - { t: "1942-06-04T07:08", kind: action, text: "Torpedo run on Akagi.", at: [-179.74840, 30.19620] }
+      - { t: "1942-06-04T07:08", kind: action, text: "Torpedo run on Akagi.", at: [-179.74675, 30.19622] }
   - id: sweeney
     name: "Walter C. Sweeney Jr."
     role: "Lieutenant-colonel, USAAF, B-17 task group"
@@ -5340,7 +5341,7 @@ people:
       - { t: "1942-06-04T19:56", with: b17-dusk-1 }
       - { t: "1942-06-04T19:57", at: [-177.33300, 28.20900] }
     events:
-      - { t: "1942-06-04T08:10", kind: action, text: "Bombs the carriers from 20,000 ft.", at: [-179.44365, 29.99992] }
+      - { t: "1942-06-04T08:10", kind: action, text: "Bombs the carriers from 20,000 ft.", at: [-179.44540, 30.00103] }
   - id: blakey
     name: "George A. Blakey"
     role: "Major, USAAF, B-17s"
@@ -5350,7 +5351,7 @@ people:
       - { t: "1942-06-04T20:11", with: b17-dusk-2 }
       - { t: "1942-06-04T20:12", at: [-177.33300, 28.20900] }
     events:
-      - { t: "1942-06-04T18:35", kind: action, text: "Attacks out of the sun from 3,600 ft.", at: [-178.63767, 31.55415] }
+      - { t: "1942-06-04T18:35", kind: action, text: "Attacks out of the sun from 3,600 ft.", at: [-178.63930, 31.55445] }
 
 weather:
   text: >-

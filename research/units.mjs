@@ -1403,6 +1403,7 @@ const GAY = R('soryu', '09:39', 1.5, 290);
 fl('pby-gay', 'us', 'PBY for Ens. Gay', 'PBY', 'PBY-5A', 1, null, [
   ['n14:10', SB, null, 'A PBY out from Midway (estimate of the hour).'],
   ['n15:40', GAY, null, 'Picks up Ens. Gay, over 30 hours in the water (airops C2).'],
+  ['n15:48', GAY, null, 'On the water while Gay is taken aboard, then up for Midway (the minutes are an estimate).'],
   ...landAt('n17:20', SB),
 ], 300);
 

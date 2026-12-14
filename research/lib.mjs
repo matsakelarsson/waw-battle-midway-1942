@@ -8,7 +8,7 @@
 // LL(); longitudes west of 180° run on below -180 (179° 30′ E = -180.5).
 // Times are tracks.mjs times: "HH:MM" on 4 June 1942, "nHH:MM" on 5 June,
 // "n2HH:MM" on 6 June, "n3HH:MM" on 7 June, by Midway's clock (UTC−12).
-import { shipTrack, trackAt } from '../site/battle-time.js';
+import { airTrack, shipTrack, trackAt } from '../site/battle-time.js';
 import { UNIT_TYPES } from '../site/lists.js';
 import { tracks } from '../tools/research/tracks.mjs';
 
@@ -176,16 +176,14 @@ export function checkFlights() {
   return found;
 }
 
-/** Where unit id (a ship or a flight) is drawn at time t, in metres: a ship as she sails (shipAt), a flight straight between its points. */
+/** Where unit id (a ship or a flight) is drawn at time t, in metres: a ship as she sails (shipAt), a flight as it is flown (airTrack). */
 export function here(id, t) {
   if (SHIPS.has(id)) return shipAt(id, t).at;
   const f = FLIGHTS.find((x) => x.id === id);
   if (!f) throw new Error(`no unit ${id}`);
   const m = typeof t === 'number' ? t : mins(t), pts = flightPoints(f).map((p) => [mins(p[0]), p[1]]);
   if (m < pts[0][0]) throw new Error(`${id} is not up at ${tm(m)}`);
-  let i = 0; while (i < pts.length - 1 && pts[i + 1][0] <= m) i++;
-  const a = pts[i], b = pts[i + 1];
-  return !b ? a[1] : lerp(a[1], b[1], (m - a[0]) / (b[0] - a[0]));
+  return trackAt(airTrack(pts.map(([pm, at]) => ({ m: pm, at }))), m).at;
 }
 /** A person's event at unit id's place at its time (or at a place in metres). */
 export const ev = (t, kind, text, at) => [t, kind, text, typeof at === 'string' ? here(at, t) : at];
