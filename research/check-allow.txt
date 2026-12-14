@@ -1,0 +1,2 @@
+# Track-check findings this battle means (npm run tracks): one key per line, as printed after "allow:", each with a # comment saying why.
+overlap yorktown × hammann  # Hammann lies secured alongside Yorktown to give her power and water for the salvage party on 6 June, until I-168's torpedoes (chronology B92, B93)

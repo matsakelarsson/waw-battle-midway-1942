@@ -1,0 +1,328 @@
+# The Battle of Midway, 4-7 June 1942. battle.yaml is made from this file by
+# node tools/research/assemble.mjs: the placeholders for the relief, ground and
+# features from research/geometry.mjs, those for units and people from
+# research/units.mjs.
+# Edit this file and those scripts, not battle.yaml. Every moment's t: names
+# the notes it is written from (research/notes/).
+id: midway-1942
+name: Battle of Midway
+war: pacific-war
+step: 4
+start: 1942-06-04T03:30
+end: 1942-06-07T06:00
+# Midway's clock, the US Navy's "zone plus 12" (UTC-12), as CinCPac, Bates and
+# Parshall & Tully keep it; the carriers' reports keep zone +10 and the
+# Japanese Tokyo time, 21 hours ahead (notes/time-of-day.md).
+utc_offset: "-12:00"
+view:
+  center: [-177.9, 29.95]
+  size_km: [620, 480]
+
+sides:
+  - id: us
+    name: United States
+    ink: blue
+    polities: [united-states]
+  - id: jp
+    name: Japan
+    ink: purple
+    polities: [japan]
+
+terrain:
+  relief:
+    base_smoothing_m: 250
+    exaggeration: 1
+    contour_interval_m: 5
+    resolution_m: 500
+    margin: 0.15
+    # nothing excluded from the relief@@EXCLUDES@@
+  ground:
+    default: { kind: sand, text: "Coral sand, low dunes and scrub, a few metres above the sea; on Sand Island ironwood trees round the old cable station.", source: "research/notes/topography.md 1.2, 1.3, 6" }
+    areas:
+@@AREAS@@
+  features:
+@@FEATURES@@
+
+units:
+@@UNITS@@
+
+people:
+@@PEOPLE@@
+
+weather:
+  text: >-
+    Light south-easterly trade wind, 5-10 knots at dawn, falling to light airs
+    of 4-5 knots in the forenoon, east and freshening in the afternoon: the
+    American carriers had to turn away from the enemy to launch. The Kidō Butai
+    came out of a front at dawn under eight-tenths cloud at 500-1,000 m; it
+    cleared to one or two tenths by the dive-bombing at 10:22; visibility 40-60
+    km, the sea smooth. Clouds gathered at sunset, with squalls in the night;
+    overcast on the 5th, clear on the 6th.
+  source: >-
+    Nagumo's report, AA tables and log (ONI Review, May 1947); Combat Narrative
+    (ONI 1943); Hornet and Enterprise reports; Bates (Naval War College 1948);
+    Heinl, Marines at Midway (1948); Morison IV (Hornet's deck log);
+    research/notes/weather.md
+  wind: { from: 125, kmh: 10 }
+  haze:
+    - { t: "1942-06-04T03:30", amount: 0.35 }
+    - { t: "1942-06-04T07:15", amount: 0.25 }
+    - { t: "1942-06-04T10:00", amount: 0.1 }
+    - { t: "1942-06-04T17:00", amount: 0.15 }
+    - { t: "1942-06-04T19:30", amount: 0.35 }
+    - { t: "1942-06-05T18:00", amount: 0.35 }
+    - { t: "1942-06-06T05:00", amount: 0.05 }
+  sun:
+    - { t: "1942-06-04T03:30", amount: 0.5 }
+    - { t: "1942-06-04T07:15", amount: 0.3 }
+    - { t: "1942-06-04T09:30", amount: 0.75 }
+    - { t: "1942-06-04T10:20", amount: 0.9 }
+    - { t: "1942-06-04T14:00", amount: 0.75 }
+    - { t: "1942-06-04T18:30", amount: 0.4 }
+    - { t: "1942-06-05T06:00", amount: 0.2 }
+    - { t: "1942-06-05T18:00", amount: 0.25 }
+    - { t: "1942-06-06T05:00", amount: 0.9 }
+  fires:
+    - { name: "Midway's fuel-oil tanks", at: [-177.37406, 28.21745], radius_m: 120, from: "1942-06-04T06:44", until: "1942-06-05T08:00", text: "Set on fire by the level bombers aiming at the seaplane hangars 500 yards to the south (Heinl); \"Tanks on fire\" at 06:44 (Shannon's log). The Marine pilots homed on the smoke at 10:00 and on the glow that night." }
+    - { name: "The seaplane hangar", at: [-177.37174, 28.21107], radius_m: 50, from: "1942-06-04T06:41", until: "1942-06-04T09:00", text: "\"Hangar is on fire\" at 06:41 (Shannon's log)." }
+    - { name: "The Kaga burning", with: kaga, radius_m: 150, from: "1942-06-04T10:24", until: "1942-06-04T19:25", text: "Four bombs (Bates), the bridge wrecked and Captain Okada killed; burning until the Hagikaze's torpedoes sank her at 19:25." }
+    - { name: "The Akagi burning", with: akagi, radius_m: 150, from: "1942-06-04T10:27", until: "1942-06-05T05:20", text: "One bomb among the armed aircraft in the hangar; burning through the night until scuttled at 05:20 on 5 June." }
+    - { name: "The Sōryū burning", with: soryu, radius_m: 130, from: "1942-06-04T10:25", until: "1942-06-04T19:13", text: "Three bombs along the flight deck; abandoned at 10:45, sank at 19:13." }
+    - { name: "The Yorktown on fire", with: yorktown, radius_m: 100, from: "1942-06-04T12:06", until: "1942-06-04T13:40", text: "Three bombs from the Hiryū's first strike; the fires out and the boilers lit again by about 13:40." }
+    - { name: "The Hiryū burning", with: hiryu, radius_m: 150, from: "1942-06-04T17:03", until: "1942-06-05T09:12", text: "Four bombs from Enterprise's dive bombers; burning through the night, scuttled at 05:10, sank about 09:12 on 5 June." }
+
+moments:
+  # Each moment names the notes it is written from (research/notes/: chronology.md B12, forces.md, …).
+  - t: 1942-06-04T03:30   # notes chronology B5-B7; forces 1, 2.1, 3; positions 1-3; time-of-day 3
+    title: Before dawn
+    view: { center: [-177.9, 29.95], size_km: [620, 480] }
+    body:
+      - "Thursday 4 June 1942, in the central Pacific, at the western end of the Hawaiian chain. Japan has come to occupy Midway Atoll, 2,100 km north-west of Hawaii, and to bring the American carriers to battle. Vice-admiral Nagumo Chūichi's carrier striking force, the Kidō Butai, comes down from the north-west at night: the carriers Akagi, Kaga, Sōryū and Hiryū, with two battleships, two heavy cruisers, a light cruiser and eleven destroyers."
+      - "The Americans are waiting for it: north-east of Midway Rear-admiral Raymond A. Spruance's Task Force 16 (Enterprise and Hornet) and Rear-admiral Frank Jack Fletcher's Task Force 17 (Yorktown) steer to be in reach at dawn; Fletcher is in tactical command. At Midway, 127 aircraft of the Navy, the Marines and the Army crowd Eastern Island's airfield and the seaplane base on Sand Island. Around one in the morning four Midway flying boats torpedoed an oiler of the invasion convoy, far to the west, by the light of the moon."
+    facts:
+      - [United States, "3 carriers with 233 aircraft; 8 cruisers, 15 destroyers; at Midway 127 aircraft, the 6th Defense Battalion and MAG-22; the submarine Nautilus among the boats on watch west of the atoll"]
+      - [Japan, "Kidō Butai: 4 carriers with 248 aircraft, 2 battleships, 2 heavy cruisers, 1 light cruiser, 11 destroyers"]
+      - [Clock, "Midway time, UTC−12; Japanese reports keep Tokyo time, 21 hours ahead, and the American carriers zone +10, 2 hours ahead"]
+      - [Sun, "at Midway rises 04:52, sets 18:43; at the Kidō Butai 04:54 and 18:55"]
+  - t: 1942-06-04T04:30   # notes chronology B7-B11; airops A1, B1, B3; time-of-day 3
+    title: The Midway strike
+    view: { center: [-179.0, 29.7], size_km: [420, 320] }
+    body:
+      - "At 03:54, an hour before sunrise, Nagumo slows to 20 knots and turns into the light south-easterly wind. At 04:30, in civil twilight, 240 miles north-west of Midway, 108 aircraft take off under the Hiryū's air officer, Lieutenant Tomonaga Jōichi: 36 Nakajima B5N torpedo planes carrying 800-kg bombs, 36 Aichi D3A dive bombers and 36 Zero fighters. One B5N turns back. The rest of the air groups, armed for ships, are held in the hangars against an American fleet that no one has yet found."
+      - "Seven search planes fly out on lines fanning from south to north-east. The Tone's No. 4, on the line that will cross the Americans, gets away at 05:00, half an hour late. From Midway eleven PBY Catalinas have been up since 04:15, and at 04:31 the Yorktown sends ten dive bombers to search the northern semicircle."
+  - t: 1942-06-04T05:34   # notes chronology B12-B14; airops A1, A4, B1
+    title: Contact
+    view: { center: [-178.6, 29.4], size_km: [420, 320] }
+    body:
+      - "At 05:34 Lieutenant Howard Ady's PBY reports \"Enemy carriers\". At 05:45 Lieutenant William Chase calls in plain language: \"Many enemy planes heading Midway bearing 320 distant 150.\" Seven minutes later Ady gives two carriers and battleships, bearing 320, distance 180, course 135, speed 25. Midway's radar finds the raid at 05:53, 93 miles out; at 05:55 the air-raid alarm sounds and every aircraft that can fly takes off: the fighters to meet the raid, the bombers to strike the carriers, the flying boats to keep out of the raid."
+      - "Over the Kidō Butai the fighters of the combat air patrol have sighted a flying boat at 05:42, and the Tone's plane reports enemy aircraft heading for the force."
+  - t: 1942-06-04T06:07   # notes chronology B15, B16; people Spruance, Browning; airops A4-A7
+    title: Attack enemy carriers
+    view: { center: [-177.9, 30.2], size_km: [560, 430] }
+    body:
+      - "At 06:07 Fletcher, who still has his own search planes out, signals Spruance: \"Proceed southwesterly and attack enemy carriers when definitely located.\" Spruance decides to strike at once and with everything he has; his chief of staff, Captain Miles Browning, reckons that Nagumo's Midway strike cannot be back aboard before nine, and that he must hold his course toward Midway until then."
+      - "At Midway the Marine dive bombers of VMSB-241 are ordered to \"Attack enemy carriers bearing 320º distant 180 miles course 135º speed 20 knots\" and take off between 06:10 and 06:20, with six TBF Avengers of a VT-8 detachment and four Army B-26 Marauders carrying torpedoes. Lieutenant-colonel Walter C. Sweeney's B-17s, already out against the invasion convoy, are turned onto the carriers."
+  - t: 1942-06-04T06:16   # notes chronology B17, B20; airops A8, B1; people Parks, Armistead
+    title: The fighters of Midway
+    view: { center: [-177.6, 28.45], size_km: [110, 85] }
+    body:
+      - "At 06:16, about 30 miles from Midway, Major Floyd B. Parks's fighters of VMF-221, at 14,000 feet, see the dive bombers 2,000 feet below them, with Zeros above. They dive on the formation; Captain Kirk Armistead's second group joins about ten minutes later. The Marines fly 20 Brewster F2A Buffaloes and a few Grumman F4F Wildcats, and the Zeros of the escort fall on them. At 06:19 Midway's lookouts see two aircraft falling in flames some 25 miles away."
+      - "Thirteen Buffaloes and two Wildcats do not come back; Parks is shot down about 30 miles north-west of Midway, bails out and is killed. Tomonaga's own aircraft is hit: \"I have been hit and have ordered each squadron to act separately.\""
+  - t: 1942-06-04T06:31   # notes chronology B18, B19, D7; topography 1.4-1.6; weather 6
+    title: The bombs fall
+    view: { center: [-177.357, 28.212], size_km: [9, 6.5] }
+    body:
+      - "At 06:29 the raid is eight miles out; at 06:31 every anti-aircraft gun on Midway opens fire. Level bombers drop their bombs on and about the seaplane hangars on Sand Island, setting them on fire and starting a large fire in the fuel-oil tanks 500 yards to the north. The hospital, laundry and canteen burn, and bombs fall around the 3-inch Battery D on the south-east shore."
+      - "On Eastern Island the Akagi's dive bombers plaster the north shore, destroying the Marine mess hall, galley and post exchange; two 805-kg bombs wreck the power plant. At the very end a direct hit on the Eastern Island command post kills the sector commander, Major William W. Benson. At 06:48 the raiders leave on 300°. The runways can still be used."
+    facts:
+      - [Raid, "06:31-06:48; 107 aircraft reached Midway; 9 lost, by Nagumo's report"]
+      - [Defenders, "VMF-221: 15 of 25 fighters lost, 10 back, 2 of them fit to fly"]
+  - t: 1942-06-04T07:00   # notes chronology B21, B33; airops C; people Spruance, Mitscher
+    title: A second attack wave
+    view: { center: [-178.0, 30.4], size_km: [520, 400] }
+    body:
+      - "At 07:00 Tomonaga signals: \"There is need for a second attack wave.\" Midway's runways and guns are still working."
+      - "At the same minute, 155 miles from where they reckon the enemy to be, Hornet and Enterprise begin to launch: from Hornet 35 SBD Dauntless dive bombers, 15 TBD Devastator torpedo planes of VT-8 under Lieutenant-commander John C. Waldron and 10 F4F fighters, led by Commander Stanhope C. Ring; from Enterprise 33 Dauntlesses under Lieutenant-commander C. Wade McClusky, 14 Devastators of VT-6 and 10 Wildcats. The wind is light and from the south-east, so the carriers must steam away from the enemy to launch. The launch is slow, and at 07:45 Spruance sends McClusky's Dauntlesses on without waiting for the rest; the groups go out in pieces."
+  - t: 1942-06-04T07:10   # notes chronology B23, B24; airops A5, A6; people Nagumo
+    title: Torpedo planes from Midway
+    view: { center: [-179.67, 30.1], size_km: [40, 30] }
+    body:
+      - "At 07:05 Lieutenant Langdon K. Fieberling's six TBFs and Captain James F. Collins's four B-26s find the Kidō Butai under a spotty overcast and attack the Akagi with torpedoes. The Zeros shoot down five of the TBFs and two of the B-26s; no torpedo hits. A damaged B-26 flies straight at the Akagi's bridge and only just misses it."
+      - "At 07:15 Nagumo, convinced that Midway must be hit again, orders the reserve rearmed: \"Planes in second attack wave stand by to carry out attack today. Re-equip yourselves with bombs.\" In the hangars the crews begin to take torpedoes off the B5Ns and hang bombs."
+  - t: 1942-06-04T07:45   # notes chronology B25, B26, D5; airops B3
+    title: Ten enemy surface ships
+    view: { center: [-178.1, 30.8], size_km: [420, 320] }
+    body:
+      - "At 07:28 the Tone's No. 4 reports: \"Sight what appears to be 10 enemy surface ships, in position bearing 10 degrees distance 240 miles from Midway. Course 150 degrees, speed over 20 knots.\" The position is out, but there are American ships where none were expected. When the report reached Nagumo is disputed; the map takes about 07:40."
+      - "At 07:45 he reverses his order: \"Prepare to carry out attacks on enemy fleet units. Leave torpedoes on those attack planes which have not as yet been changed to bombs\", and tells the float plane to find out what the ships are. It reports cruisers and destroyers at 08:09, and at 08:20 \"what appears to be a carrier\"."
+  - t: 1942-06-04T07:55   # notes chronology B27, B28; airops A4, A7; people Henderson
+    title: Henderson's glide attack
+    view: { center: [-179.55, 29.98], size_km: [40, 30] }
+    body:
+      - "At 07:55 Major Lofton R. Henderson's sixteen Marine Dauntlesses sight the Kidō Butai through broken cloud. He leads them round in a wide circle and down through the clouds in a shallow glide on the Hiryū. Henderson is shot down on the run-in and Captain Elmer Glidden leads the rest; Zeros and gunfire knock down half of them, and the Hiryū is not hit."
+      - "Between 08:10 and 08:20 Sweeney's B-17s bomb from 20,000 feet. They claim hits; there are none, but their photographs show the Akagi and Sōryū turning hard under the bombs."
+  - t: 1942-06-04T08:20   # notes chronology B30-B32; airops A7; people Norris
+    title: Vindicators and a submarine
+    view: { center: [-179.45, 29.95], size_km: [40, 30] }
+    body:
+      - "At 08:20 Major Benjamin W. Norris's old SB2U Vindicators sight the force and, harried by Zeros, glide down on a battleship, the Haruna; there are near misses only, and two or three Vindicators are lost. The surviving Marine aircraft find their way home by the smoke of Midway's burning oil tanks."
+      - "Beneath the attacks the submarine Nautilus, Lieutenant-commander William H. Brockman, has come up among the Japanese ships; about 08:25 she fires a torpedo at a battleship without effect, and the destroyer Arashi drives her deep with depth charges. Nagumo's Midway strike is now back overhead, waiting to land."
+  - t: 1942-06-04T09:05   # notes chronology B33-B35, D2; airops C1, C6, D; people Mitscher, Ring, Waldron, Fletcher
+    title: Recovery
+    view: { center: [-178.1, 30.6], size_km: [560, 430] }
+    body:
+      - "From 08:37 the four carriers take aboard the Midway strike, all the while launching and landing fighters for the patrol. At 09:05 Nagumo signals that once his aircraft are aboard he will go north to find and destroy the American task force; at 09:17 the Kidō Butai turns to 070°, toward the Americans. Its counter-strike is being armed in the hangars."
+      - "Yorktown launches between 08:38 and 09:06: twelve Devastators of VT-3 under Lieutenant-commander Lance E. Massey, seventeen Dauntlesses of VB-3 under Lieutenant-commander Maxwell F. Leslie and six Wildcats under Lieutenant-commander John S. Thach. Hornet's group is already far out: Mitscher's report gives its course as 239°, the bearing of the enemy, but its pilots and later historians put it on about 265°, north of the Kidō Butai. About fifteen minutes out Waldron broke away to the south-west with VT-8, against Ring's order."
+  - t: 1942-06-04T09:20   # notes chronology B36, B37; airops C2, C5, B2; people Waldron, Gay, Gray
+    title: Torpedo Squadron 8
+    view: { center: [-179.25, 29.9], size_km: [40, 30] }
+    body:
+      - "At 09:20 Waldron's fifteen Devastators, flying at 100 knots under the clouds, find the Kidō Butai and attack at once, without fighters: Lieutenant James S. Gray's Wildcats of VF-6, high above, followed VT-8 by mistake and wait for a call that never comes. Zeros meet the torpedo planes about eight miles out. One after another all fifteen are shot down; none of their torpedoes hits. Of thirty men, one lives."
+      - "Ensign George H. Gay drops his torpedo, pulls up over a carrier's deck and crashes in the sea among the Japanese ships. He hides under a floating seat cushion and watches what follows."
+  - t: 1942-06-04T09:40   # notes chronology B38, B41; airops C3, C4; people Lindsey, McClusky
+    title: Torpedo Squadron 6
+    view: { center: [-179.15, 30.0], size_km: [130, 100] }
+    body:
+      - "From 09:40 to 09:58 Lieutenant-commander Eugene E. Lindsey's fourteen Devastators of VT-6 attack the Kaga from both bows. She dodges every torpedo; ten of the fourteen are shot down, Lindsey among them."
+      - "McClusky's thirty-odd Dauntlesses have found empty sea where the enemy should have been. At 09:35, with fuel running low, he turns north to search; at 09:55 he sees a Japanese destroyer, the Arashi, racing north-east to rejoin after depth-charging the Nautilus, and follows her course."
+  - t: 1942-06-04T10:06   # notes chronology B40; airops C6, B2; people Massey, Thach
+    title: Torpedo Squadron 3
+    view: { center: [-179.06, 30.1], size_km: [40, 30] }
+    body:
+      - "At 10:06 the Akagi sights VT-3's twelve Devastators coming in from the south-east with Thach's six Wildcats. Zeros catch them fourteen miles out. Thach's pairs weave across each other to cover one another and shoot down several Zeros, but they cannot protect the torpedo planes: ten of the twelve fall, Massey in flames a mile from his target, the Hiryū. No torpedo hits."
+      - "Three torpedo attacks in an hour have cost 35 of 41 Devastators and hit nothing. But the Japanese fighters have been drawn down low and to the south-east, and no one is watching the sky above."
+  - t: 1942-06-04T10:22   # notes chronology B41, B42, D1, D4; airops C4; people McClusky, Gallaher, Okada; time-of-day 3
+    title: The Kaga
+    view: { center: [-179.01, 30.17], size_km: [30, 22] }
+    body:
+      - "At 10:22, out of a nearly clear sky and a high sun in the south-east, McClusky leads his Dauntlesses down on the Kaga: Lieutenant Wilmer E. Gallaher's VS-6 and most of VB-6. Four bombs hit, two on the starboard bow, one on the starboard quarter and one amidships to port. One wrecks the bridge and kills Captain Okada Jisaku; by 10:24 she is on fire."
+      - "The flight decks were not full of a counter-strike ready to take off, as Commander Fuchida Mitsuo told it after the war. A few patrol fighters were on deck, and the strike aircraft were in the hangars, being armed and fuelled. That is why the hangar fires were so violent: \"Planes were loaded up with bombs inside the hangar and caught fire\" (the Akagi's captain)."
+  - t: 1942-06-04T10:25   # notes chronology B43, B44, D3, D6; airops C4, C6; people Best, Leslie, Fuchida
+    title: Six minutes
+    view: { center: [-179.0, 30.18], size_km: [30, 22] }
+    body:
+      - "At 10:25 Leslie's VB-3 from Yorktown, arriving at the same moment by chance, dives from the north on the Sōryū: three bombs along the centre line of the flight deck. Leslie's own bomb had fallen off on the way out through a faulty arming switch; he leads the dive anyway, strafing."
+      - "Lieutenant Richard H. Best saw every Dauntless going for the Kaga and pulled out with his two wingmen. At 10:26 the three dive on the Akagi. Lieutenant Kroeger's bomb falls ten metres from the bridge; Best's hits by the after elevator among the armed aircraft in the hangar; Ensign Weber's falls close astern and jams the rudder. One bomb is enough. By 10:28 three carriers are burning."
+    facts:
+      - [Kaga, "4 hits, 10:22-10:24"]
+      - [Sōryū, "3 hits, 10:25-10:28"]
+      - [Akagi, "1 hit and 2 near misses, 10:26"]
+  - t: 1942-06-04T10:46   # notes chronology B45, B46; people Nagumo, Kusaka, Fuchida, Abe, Yanagimoto
+    title: Nagumo leaves the Akagi
+    view: { center: [-179.0, 30.2], size_km: [50, 38] }
+    body:
+      - "The Sōryū stops at 10:40 and her captain, Yanagimoto Ryūsaku, orders her abandoned at 10:45; he stays aboard. The Akagi's rudder is jammed and her engines stop at 10:42. At 10:46 Nagumo, persuaded by his chief of staff Kusaka, leaves the burning bridge and goes by the destroyer Nowaki's boat to the light cruiser Nagara, where he raises his flag at about 11:30. Commander Fuchida, going down a rope from the bridge, is thrown to the deck by an explosion and breaks both ankles."
+      - "Until Nagumo is back in command, Rear-admiral Abe Hiroaki in the Tone is the senior officer able to act. The Hiryū, which was some way to the north, is untouched."
+  - t: 1942-06-04T10:54   # notes chronology B47-B49; airops A9, B4, B6, C1; people Yamaguchi, Kobayashi
+    title: The Hiryū strikes back
+    view: { center: [-178.1, 30.7], size_km: [330, 250] }
+    body:
+      - "\"All our planes are taking off now\", Rear-admiral Yamaguchi Tamon signals. Between 10:54 and 10:58 the Hiryū launches eighteen dive bombers under Lieutenant Kobayashi Michio and six Zeros. They steer for the carrier the Chikuma's float plane has been shadowing since about 10:45: the Yorktown, 90 miles to the east-north-east."
+      - "Hornet's group has found nothing. Ring and VS-8 turn back for the ship; thirteen of VB-8 go to Midway, where at 11:00 six of them jettison their bombs in the water off the atoll and land; all ten Wildcats of VF-8 run out of fuel and ditch. Later Leslie, unable to land on the Yorktown, ditches beside the cruiser Astoria."
+  - t: 1942-06-04T12:06   # notes chronology B51, B52; airops B6, C7; people Buckmaster, Fletcher, Kobayashi
+    title: The Yorktown bombed
+    view: { center: [-176.83, 30.85], size_km: [40, 30] }
+    body:
+      - "Radar finds the raid at 11:52. Twelve of Yorktown's Wildcats meet it 15 to 20 miles out and shoot down more than half the dive bombers, Kobayashi among them; seven or eight get through, dive through the gunfire from 12:06 and put three bombs into her. One bursts in the uptakes and puts out most of her boilers; by 12:20 she is dead in the water, burning."
+      - "Fletcher shifts his flag to the Astoria at about 13:00. Her crew put out the fires; by 13:40 the boilers are lit again and at 13:50 she can make 20 knots."
+  - t: 1942-06-04T13:31   # notes chronology B53-B58; airops B7; people Tomonaga
+    title: The second strike
+    view: { center: [-177.8, 30.85], size_km: [330, 250] }
+    body:
+      - "At 13:31 the Hiryū sends off what she has left: ten torpedo planes, one of them the Akagi's, and six Zeros, two of them the Kaga's, under Tomonaga. Only five or six of Kobayashi's dive bombers came back."
+      - "Far astern the Nautilus finds a crippled carrier and at 13:59-14:05 fires torpedoes; one hits the Kaga and does not explode. Brockman takes her for the Sōryū."
+  - t: 1942-06-04T14:41   # notes chronology B59-B62, D6; airops B7, C7, E1; people Tomonaga, Buckmaster
+    title: Torpedoes
+    view: { center: [-176.72, 30.72], size_km: [40, 30] }
+    body:
+      - "Radar finds Tomonaga's strike at 14:27, 33 miles out. The Yorktown is under way at 19 knots, some of her fighters still refuelling, and the Japanese take her for a second, undamaged carrier. Thach's fighters and the guns cut down half the torpedo planes, Tomonaga among them, but two torpedoes hit her port side at 14:44, thirty seconds apart. Without power she lists to 26°, and at 14:55 Captain Elliott Buckmaster, fearing she will capsize, orders her abandoned."
+      - "At about 14:45 Lieutenant Samuel Adams of VS-5, one of the ten scouts the Yorktown sent out before the first attack, reports \"1 CV, 2 BB, 3 CA, 4 DD\" steaming north: the Hiryū and her escort."
+  - t: 1942-06-04T15:30   # notes chronology B63, B64; airops E2, E3; people Spruance, Gallaher, Best
+    title: Twenty-four Dauntlesses
+    view: { center: [-177.3, 31.0], size_km: [380, 290] }
+    body:
+      - "At 15:30 Enterprise launches 24 Dauntlesses under Gallaher, eleven with 1,000-lb and thirteen with 500-lb bombs, six of VS-6, four of VB-6 and fourteen of Yorktown's VB-3 under Lieutenant Dewitt W. Shumway, who had landed on Enterprise. Hornet's sixteen follow at 16:03."
+      - "In the Hiryū Yamaguchi gathers what is left, five bombers, five torpedo planes and ten fighters, and at 16:30 signals Nagumo that he will strike again at dusk, about 18:00."
+  - t: 1942-06-04T17:03   # notes chronology B66-B68; airops E2, E3, A10; people Kaku, Yamaguchi, Best
+    title: The Hiryū
+    view: { center: [-178.45, 31.56], size_km: [40, 30] }
+    body:
+      - "Gallaher's group sights three columns of smoke to the south at 16:50, swings wide to the south-west and comes in out of the sun. At 17:03 four bombs hit the Hiryū, one from Best, his second carrier of the day; her forward elevator is thrown up against the island. She burns, but keeps steaming."
+      - "Hornet's dive bombers arrive at 17:30, find her burning and attack the escorts without hitting; B-17s from Midway bomb the cruisers from 17:45. At 17:00 Midway hears of a burning enemy carrier 200 miles to the north-west."
+  - t: 1942-06-04T19:13   # notes chronology B69-B73; people Yanagimoto, Aoki; positions 4
+    title: Sunset
+    view: { center: [-179.15, 30.3], size_km: [60, 45] }
+    body:
+      - "The sun sets at the Kidō Butai at 18:55. At 19:13 the Sōryū sinks, Yanagimoto with her. At 19:25 the Kaga, abandoned since about 16:40, sinks stern first after two torpedoes from the destroyer Hagikaze."
+      - "The Akagi still floats, burning. At about 19:20 her captain, Aoki Taijirō, orders her abandoned; he ties himself to an anchor and is persuaded off later that night. At 19:15 Yamamoto Isoroku, far to the west with the Main Body, orders his forces to pursue and occupy Midway."
+  - t: 1942-06-04T21:23   # notes chronology B74-B79; airops A11; people Spruance, Norris
+    title: Night
+    view: { center: [-178.0, 30.4], size_km: [560, 430] }
+    body:
+      - "Midway's Marine bombers went out at 19:00 into squalls to find the burning carrier and found nothing; Major Norris did not come back, and the rest landed at 22:00 by the light of the oil fires and the searchlights. PT boats sent out at 19:30 found nothing in the squalls either."
+      - "Spruance takes his carriers east for the night, to keep out of a night action with the Japanese battleships and cruisers; at midnight he turns north, and before two west again. At 21:23 the Hiryū goes dead in the water. At 22:55 Yamamoto puts Vice-admiral Kondō in command, and before half past midnight the cruisers' bombardment of Midway is called off."
+  - t: 1942-06-05T01:20   # notes chronology B80-B82; airops F; forces 2.2, 2.3
+    title: The I-168 shells Midway
+    view: { center: [-177.36, 28.22], size_km: [30, 22] }
+    body:
+      - "Friday 5 June. At 01:20 the submarine I-168, which surfaced off Eastern Island at 21:54, opens fire on Sand Island from the south-west. A searchlight finds her at 01:24 and two 3-inch batteries open up; after eight rounds, all in the lagoon, she dives at 01:28."
+      - "North-west of the atoll, Rear-admiral Kurita's four heavy cruisers, sent to bombard Midway, turn back on Yamamoto's orders. When the submarine Tambor is sighted, at about 02:15, the Mogami rams the Mikuma. At 02:55 Yamamoto cancels the invasion of Midway."
+  - t: 1942-06-05T05:10   # notes chronology B83-B85, B87; people Yamaguchi, Kaku, Nagumo
+    title: Scuttled
+    view: { center: [-178.95, 30.95], size_km: [150, 115] }
+    body:
+      - "The Hiryū's crew is ordered off at 03:15. Yamaguchi and Captain Kaku Tomeo stay aboard. At 05:10 the destroyer Makigumo puts a torpedo into her, and the destroyers steam away. At 05:20 the Akagi, scuttled by four destroyers' torpedoes on Nagumo's order, sinks bow first."
+      - "The Hiryū does not go down at once. A float plane from the light carrier Hōshō finds her still afloat at about 06:30; she sinks at about 09:12, taking Yamaguchi and Kaku with her. Thirty-five of her engineers, left behind, later became American prisoners."
+  - t: 1942-06-05T13:08   # notes chronology B88, B89; airops C2, F; people Gay, Buckmaster
+    title: The Yorktown in tow
+    view: { center: [-176.55, 30.65], size_km: [80, 60] }
+    body:
+      - "The Yorktown has not sunk. Abandoned and listing, she drifts with the destroyer Hughes standing by; the minesweeper Vireo arrives at 11:35 and takes her in tow at 13:08, slowly, toward Pearl Harbor. Buckmaster gathers a salvage party to go back aboard."
+      - "In the afternoon a PBY picks up Ensign Gay, after more than 30 hours in the water. Spruance's carriers steam west after the retreating Japanese; their afternoon strikes find only the destroyer Tanikaze, which escapes."
+  - t: 1942-06-06T13:36   # notes chronology B90-B93; airops F; forces 2.3, 3; people Buckmaster, Tanabe
+    title: The I-168
+    view: { center: [-176.47, 30.68], size_km: [18, 13] }
+    body:
+      - "Saturday 6 June. Far to the west, outside the map, Spruance's aircraft attack the damaged cruisers Mogami and Mikuma three times; the Mikuma sinks that evening."
+      - "By the Yorktown the destroyer Hammann lies alongside, giving power and water to the salvage party, which has been aboard since 04:15. The I-168, Lieutenant-commander Tanabe Yahachi, found the carrier at 04:10. At about 13:31 she fires four torpedoes from some 1,900 yards: two hit the Yorktown and one hits the Hammann amidships. The Hammann sinks at 13:39, and her depth charges go off among the men in the water; about 80 of her crew die. The I-168 survives some 40 depth charges and escapes."
+  - t: 1942-06-07T05:01   # notes chronology B94; forces 1; positions 5
+    title: The Yorktown sinks
+    view: { center: [-176.55, 30.62], size_km: [30, 22] }
+    body:
+      - "Sunday 7 June. Through the night the list increases, and at 05:01 the Yorktown rolls over to port and sinks in about 5,300 metres of water, where her wreck was found in 1998."
+      - "Japan lost four carriers, the heavy cruiser Mikuma, 248 carrier aircraft and some 3,057 men, among them about 110 aircrew. The United States lost the Yorktown and the Hammann, about 150 aircraft and 307 men. Midway was not invaded."
+    facts:
+      - [Japan, "4 carriers and 1 heavy cruiser sunk; 248 carrier aircraft; about 3,057 dead"]
+      - [United States, "1 carrier and 1 destroyer sunk; about 150 aircraft; 307 dead"]
+
+notes:
+  - "Times are Midway's, zone plus 12 (UTC−12), the clock of CinCPac's report, the Combat Narrative, Bates, Morison and Parshall & Tully. Nagumo's report keeps Tokyo time (21 hours ahead, and a day later) and the Enterprise, Hornet, Yorktown and Fletcher reports zone plus 10 (2 hours ahead); every time from them has been converted. Where the sources differ by a few minutes the map takes the times research/notes/chronology.md recommends: first bombs on Midway 06:31, the Tone's report received about 07:40, the Kaga hit 10:22-10:24, the Sōryū 10:25-10:28, the Akagi 10:26, the Hiryū 17:03, the Yorktown bombed 12:06-12:15 and torpedoed at 14:44, the Sōryū sunk at 19:13, the Akagi at 05:20 and the Yorktown at 05:01 on 7 June."
+  - "World at War's step text says the dive bombers found the three carriers \"with their decks full of refuelling aircraft\". The map does not draw that. It is Fuchida Mitsuo's account (Midway, 1951), in which the counter-strike was spotted on deck with engines running and would have flown off in five minutes. Parshall and Tully (Shattered Sword, 2005), Isom (2000) and the Japanese records show otherwise: the decks were working the combat air patrol, a few fighters on them at 10:22, and the strike aircraft were still in the hangars being armed and fuelled; it could not have flown before about 10:45-11:30. The hangars full of fuelled and armed aircraft are why one to four bombs destroyed each ship. Nagumo's own log of 1942 mentions no strike ready to launch."
+  - "Hornet's \"flight to nowhere\". Mitscher's report gives the objective as 239°, 155 miles, and says the squadrons searched along it and turned south; Ring said the same in 1946, and Bates follows them. Weisheit (1993), Lundstrom, Mrazek and Symonds (2012), from the aircrews' accounts, VT-8's breakaway and Gray's view of the formations, put the group on about 265°, north of the Kidō Butai. The map draws 265° for Ring, VS-8, VB-8 and VF-8, VT-8 breaking away to the south-west about fifteen minutes out; where VS-8 turned back and VF-8 ditched is not known and is estimated."
+  - "Other disputes, and what is drawn: VT-3's target the Hiryū (Massey's own article and later accounts; Morison says the Sōryū); Henderson's target the Hiryū (Nagumo's AA tables, Morison and Parshall & Tully; Heinl says the Akagi); one bomb hit on the Akagi, Best's (Parshall & Tully, from the Japanese records; Nagumo's report and older accounts give two or three); four hits on the Kaga (Bates; three to five in Parshall & Tully); the Nautilus's afternoon torpedo a dud on the Kaga (Parshall & Tully, Tully's record; the Nautilus took her for the Sōryū); the Yorktown's torpedo hits at 14:44 (14:42-14:45 in every source but the Yorktown's report, written from memory); the Mogami-Mikuma collision about 02:15-02:30 on 5 June (the cruisers' own times fit no clock); the Vireo's tow at 13:08 on 5 June (the Combat Narrative; CinCPac gives 14:36). Heinl gives the bombing of Midway's hangars to the Kaga's level bombers and Battery D to the Sōryū's dive bombers, while Nagumo's report has the Hiryū's and Sōryū's B5Ns as the level bombers and the Akagi's and Kaga's D3As as the dive bombers; the text names only the Akagi's dive bombers on Eastern Island, where both agree."
+  - "Positions. The Kidō Butai's track follows the positions in Nagumo's and Bates's reports and Bates's plotted plates (1948), the US task forces' their action reports and Bates; between these points the tracks are straight, and the courses during the air attacks are simplified to a few turns. The carriers' stations in the ring formation and their separation under attack (Kaga to the west of the Akagi, the Sōryū to the north-east and the Hiryū some 10 km to the north at 10:22) are from Parshall & Tully as research/notes/positions.md gives them. The sinking places are those of Nagumo's report, Tully's records and the Japanese destroyers. Bates puts the Yorktown's sinking 14 miles from her wreck, found in 1998 at 30° 36′ N 176° 34′ W; the map draws her drift and tow from the torpedoing to the wreck. The positions are good to some 10-20 km: the ships navigated by dead reckoning and their positions differ by that much."
+  - "Aircraft are drawn as squadrons and strike groups, one marker for each, with the number of aircraft as strength; a fighter escort flies with the group it escorts, and the combat air patrols are drawn as groups circling over their carriers. Routes run straight between the places and times the reports give (take-off, departure, sighting, attack, return), at about cruising speed on the long legs (TBD about 170-200 km/h, SBD, D3A and B5N about 200-290, B-17 and B-26 about 300-350; fighters with the groups they escort) and faster only in the dash of an attack; where a report gives no time or place the leg is an estimate. Midway's radar had the raid 93 miles out at 05:53, which cannot be squared with its meeting VMF-221 30 miles out at 06:16; the raid is drawn at its own pace. Fieberling's TBFs and Collins's B-26s are drawn taking off about 06:00 and 06:10 (Bates gives the B-26s 06:25, too late for their 07:10 attack), and Yorktown's VB-3 about 08:45 (its own report says 09:00, too late for the 09:45 rendezvous). Losses are taken off where the reports put them."
+  - "Losses: Japan 4 carriers and the heavy cruiser Mikuma; 248 carrier aircraft; 3,057 dead (Parshall & Tully; Nagumo's report gives about 2,155 for the four carriers alone). United States: the Yorktown and the Hammann; about 150 aircraft; 307 dead (CinCPac: 92 officers and 215 men)."
+  - "The atolls are drawn as they were in 1942: Sand Island's outline and the islet by Brooks Channel from Map 1 of Heinl's Marines at Midway (1948), fitted to today's ground, Eastern Island from today's OpenStreetMap outline, which the 1942 map matches, and its three runways, the batteries, command posts, tanks and buildings from the same map; the airfield and harbour of today are later. Kure and Pearl and Hermes are OpenStreetMap's (Kure without its strip of 1960). The depths are from ETOPO 2022."
+
+sources:
+  - { title: "Commander in Chief, Pacific Fleet (Nimitz), Battle of Midway, report of 28 June 1942 (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USN/rep/Midway/Midway-CinCPac.html" }
+  - { title: "Commander Task Force 16 (Spruance), report and carrier reports, 16 June 1942 (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USN/rep/Midway/Midway-Carriers.html" }
+  - { title: "Commander Cruisers Pacific (Fletcher), report on the Battle of Midway (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USN/rep/Midway/Midway-Cruisers.html" }
+  - { title: "USS Yorktown (CV-5), report of action, 4-6 June 1942 (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USN/ships/logs/CV/cv5-Midway.html" }
+  - { title: "USS Enterprise (CV-6), report of action, 4-6 June 1942 (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USN/ships/logs/CV/cv6-Midway.html" }
+  - { title: "USS Hornet (CV-8), report of action, 4-6 June 1942 (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USN/ships/logs/CV/cv8-Midway.html" }
+  - { title: "USS Hammann (DD-412), loss in action, 6 June 1942 (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USN/ships/logs/DD/dd412-Midway.html" }
+  - { title: "Office of Naval Intelligence, The Battle of Midway, June 3-6, 1942, Combat Narrative (1943) (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USN/USN-CN-Midway/index.html" }
+  - { title: "The Japanese Story of the Battle of Midway: First Air Fleet (Nagumo) Detailed Battle Report No. 6, ONI Review, May 1947 (HyperWar)", url: "https://www.ibiblio.org/hyperwar/Japan/IJN/rep/Midway/Nagumo/index.html" }
+  - { title: "Robert D. Heinl, Marines at Midway (USMC Historical Section 1948) (HyperWar)", url: "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Midway.html" }
+  - { title: "Richard W. Bates, The Battle of Midway including the Aleutian Phase (Naval War College 1948) (Internet Archive)", url: "https://archive.org/details/battleofmidwayin00bate" }
+  - { title: "Samuel Eliot Morison, History of United States Naval Operations in World War II, vol. 4: Coral Sea, Midway and Submarine Actions (1949) (Internet Archive)", url: "https://archive.org/details/husno-volume-iv-coral-sea-midway-and-submarine-actions-may-1942-august-1942" }
+  - { title: "Wesley F. Craven and James L. Cate, The Army Air Forces in World War II, vol. 1, ch. 12 (HyperWar)", url: "https://www.ibiblio.org/hyperwar/AAF/I/AAF-I-12.html" }
+  - { title: "Dallas W. Isom, The Battle of Midway: Why the Japanese Lost, Naval War College Review 53/3 (2000)", url: "https://holtz.org/Library/Social%20Science/History/Machine%20Age/Battle%20of%20Midway%20-%20Isom%202000.htm" }
+  - { title: "Anthony Tully, Jonathan Parshall and others, tabular records of movement: Akagi, Kaga, Sōryū, Hiryū, Tone, Chikuma, Nagara, Mikuma, Mogami, I-168 (combinedfleet.com)", url: "http://www.combinedfleet.com/Akagi.htm" }
+  - { title: "Battle of Midway (Wikipedia), for Parshall & Tully, Shattered Sword (2005), Lundstrom and Symonds as it cites them", url: "https://en.wikipedia.org/wiki/Battle_of_Midway" }
+  - { title: "Battle of Midway order of battle (Wikipedia)", url: "https://en.wikipedia.org/wiki/Battle_of_Midway_order_of_battle" }
+  - { title: "ETOPO 2022 15 arc-second Global Relief Model (NOAA NCEI, CC0), doi:10.25921/fd45-gt74", url: "https://www.ncei.noaa.gov/products/etopo-global-relief-model" }
+  - { title: "Copernicus DEM GLO-30 (ESA)", url: "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM" }
+  - { title: "OpenStreetMap (ODbL)", url: "https://www.openstreetmap.org/" }
