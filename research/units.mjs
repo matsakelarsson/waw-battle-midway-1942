@@ -264,6 +264,8 @@ function build(id) {
     if (note) q[3] = q[3] ? `${q[3]} ${note}` : note;
   }
   facings(out);
+  // Keeping station on the tow, slower than a ship under way: she points along it, not the way she came.
+  if (TOWED[id]) for (const p of out) if (p[0] >= M(TOWED[id]) && p[0] <= M('n213:36')) p[4] = TOWC;
   ship(id, side, name, short, type, len, beam, crew, cmd, out.map(([m, at, s, n, f]) => [tm(m), at, s, n, f]), { named });
 }
 
@@ -696,6 +698,9 @@ const YPTS = [
 ];
 add2('yorktown', YPTS);
 const PY = path(YPTS);
+// From 13:08 on 5 June to I-168's torpedoes Yorktown is towed on TOWC at the pace of the drawn tow; Vireo ahead,
+// Hammann alongside and the destroyers screening her keep station on it, each from when she joins.
+const TOWED = { yorktown: 'n13:08', vireo: 'n13:08', hughes: 'n13:08', gwin: 'n16:00', balch: 'n202:00', benham: 'n202:00', hammann: 'n202:00' };
 nt('yorktown', '04:31', 'Launches ten SBDs of VS-5 to search north (forces.md 3).');
 nt('yorktown', '08:38', 'Begins launching 17 SBDs, 12 TBDs and 6 F4Fs (forces.md 3).');
 nt('yorktown', '11:33', 'Launches scouts and her CAP (positions.md 3).');

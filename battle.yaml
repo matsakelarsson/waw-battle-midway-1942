@@ -1485,9 +1485,9 @@ units:
       - { t: "1942-06-04T14:40", at: [-176.72717, 30.72673], facing: 147, frontage_m: 25, depth_m: 251, state: engaged, note: "Hiryū's torpedo planes attack (chronology B60)." }
       - { t: "1942-06-04T14:42", at: [-176.71947, 30.71649], facing: 122, frontage_m: 25, depth_m: 251, state: engaged, note: "Two torpedo hits on her port side; rudder jammed (positions.md 3)." }
       - { t: "1942-06-04T14:45", at: [-176.71505, 30.71412], facing: 122, frontage_m: 25, depth_m: 251, state: disabled, note: "Dead in the water, listing; abandoned at 15:00 (positions.md 3)." }
-      - { t: "1942-06-05T13:08", at: [-176.67122, 30.70420], facing: 122, frontage_m: 25, depth_m: 251, state: disabled, note: "Vireo takes her in tow (chronology B88)." }
-      - { t: "1942-06-06T04:15", at: [-176.61181, 30.64414], facing: 122, frontage_m: 25, depth_m: 251, state: disabled, note: "The salvage party goes aboard (chronology B92)." }
-      - { t: "1942-06-06T13:36", at: [-176.57507, 30.60698], facing: 122, frontage_m: 25, depth_m: 251, state: disabled, note: "Two of I-168's torpedoes hit her (chronology B93)." }
+      - { t: "1942-06-05T13:08", at: [-176.67122, 30.70420], facing: 139, frontage_m: 25, depth_m: 251, state: disabled, note: "Vireo takes her in tow (chronology B88)." }
+      - { t: "1942-06-06T04:15", at: [-176.61181, 30.64414], facing: 139, frontage_m: 25, depth_m: 251, state: disabled, note: "The salvage party goes aboard (chronology B92)." }
+      - { t: "1942-06-06T13:36", at: [-176.57507, 30.60698], facing: 139, frontage_m: 25, depth_m: 251, state: disabled, note: "Two of I-168's torpedoes hit her (chronology B93)." }
       - { t: "1942-06-07T05:01", at: [-176.56783, 30.59967], facing: 122, frontage_m: 25, depth_m: 251, state: destroyed, note: "Rolls over to port and sinks (chronology B94; wreck found 1998, positions.md 3)." }
       - { t: "1942-06-07T05:10", at: [-176.56783, 30.59967], facing: 122, frontage_m: 25, depth_m: 251, state: gone }
   - id: northampton
@@ -2191,8 +2191,8 @@ units:
       - { t: "1942-06-04T23:49", at: [-174.64491, 30.46381], facing: 117, frontage_m: 11, depth_m: 116, state: moving }
       - { t: "1942-06-05T00:04", at: [-174.56682, 30.42946], facing: 117, frontage_m: 11, depth_m: 116, state: moving }
       - { t: "1942-06-05T21:44", at: [-174.56682, 30.42946], facing: 277, frontage_m: 11, depth_m: 116, state: moving }
-      - { t: "1942-06-06T02:00", at: [-176.59821, 30.64177], facing: 277, frontage_m: 11, depth_m: 116, state: moving, note: "Back with Hammann and Benham and the salvage party (chronology B92)." }
-      - { t: "1942-06-06T13:00", at: [-176.55498, 30.59806], facing: 278, frontage_m: 11, depth_m: 116, state: moving }
+      - { t: "1942-06-06T02:00", at: [-176.59821, 30.64177], facing: 139, frontage_m: 11, depth_m: 116, state: moving, note: "Back with Hammann and Benham and the salvage party (chronology B92)." }
+      - { t: "1942-06-06T13:00", at: [-176.55498, 30.59806], facing: 139, frontage_m: 11, depth_m: 116, state: moving }
       - { t: "1942-06-06T13:50", at: [-176.57744, 30.60092], facing: 278, frontage_m: 11, depth_m: 116, state: moving, note: "Picks up survivors, among them Commander True (forces.md 3)." }
       - { t: "1942-06-06T15:00", at: [-176.57744, 30.60092], facing: 106, frontage_m: 11, depth_m: 116, state: moving }
       - { t: "1942-06-06T16:00", at: [-176.55150, 30.59454], facing: 106, frontage_m: 11, depth_m: 116, state: moving }
@@ -2330,8 +2330,8 @@ units:
       - { t: "1942-06-04T23:49", at: [-174.67185, 30.42310], facing: 56, frontage_m: 11, depth_m: 104, state: moving }
       - { t: "1942-06-05T00:04", at: [-174.55127, 30.49279], facing: 56, frontage_m: 11, depth_m: 104, state: moving }
       - { t: "1942-06-05T21:38", at: [-174.55127, 30.49279], facing: 275, frontage_m: 11, depth_m: 104, state: moving }
-      - { t: "1942-06-06T02:00", at: [-176.64310, 30.64177], facing: 275, frontage_m: 11, depth_m: 104, state: moving }
-      - { t: "1942-06-06T13:00", at: [-176.59987, 30.59806], facing: 50, frontage_m: 11, depth_m: 104, state: moving }
+      - { t: "1942-06-06T02:00", at: [-176.64310, 30.64177], facing: 139, frontage_m: 11, depth_m: 104, state: moving }
+      - { t: "1942-06-06T13:00", at: [-176.59987, 30.59806], facing: 139, frontage_m: 11, depth_m: 104, state: moving }
       - { t: "1942-06-06T13:50", at: [-176.57911, 30.61314], facing: 50, frontage_m: 11, depth_m: 104, state: moving }
       - { t: "1942-06-06T15:00", at: [-176.57911, 30.61314], facing: 219, frontage_m: 11, depth_m: 104, state: moving }
       - { t: "1942-06-06T16:00", at: [-176.59639, 30.59454], facing: 219, frontage_m: 11, depth_m: 104, state: moving }
@@ -2831,8 +2831,8 @@ units:
       - { t: "1942-06-04T23:49", at: [-174.67185, 30.47738], facing: 99, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-05T00:04", at: [-174.58237, 30.46565], facing: 99, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-05T21:43", at: [-174.58237, 30.46565], facing: 277, frontage_m: 11, depth_m: 106, state: moving }
-      - { t: "1942-06-06T02:00", at: [-176.62066, 30.67569], facing: 277, frontage_m: 11, depth_m: 106, state: moving }
-      - { t: "1942-06-06T05:00", at: [-176.60887, 30.66377], facing: 187, frontage_m: 11, depth_m: 106, state: moving }
+      - { t: "1942-06-06T02:00", at: [-176.62066, 30.67569], facing: 139, frontage_m: 11, depth_m: 106, state: moving }
+      - { t: "1942-06-06T05:00", at: [-176.60887, 30.66377], facing: 139, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-06T05:30", at: [-176.61179, 30.64385], facing: 139, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-06T06:00", at: [-176.60509, 30.63707], facing: 139, frontage_m: 11, depth_m: 106, state: moving, note: "Alongside Yorktown's starboard side, giving power, water and pumps (chronology B92; forces.md 3)." }
       - { t: "1942-06-06T13:36", at: [-176.57522, 30.60687], facing: 139, frontage_m: 11, depth_m: 106, state: disabled, note: "Broken in two by one of I-168's torpedoes (positions.md 3)." }
@@ -2975,8 +2975,8 @@ units:
       - { t: "1942-06-04T16:33", at: [-176.72517, 30.70070], facing: 295, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-04T16:34", at: [-176.72949, 30.70244], facing: 352, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-04T17:00", at: [-176.73309, 30.72443], facing: 352, frontage_m: 11, depth_m: 106, state: moving, note: "Stands by the abandoned Yorktown through the night (forces.md 3)." }
-      - { t: "1942-06-05T13:08", at: [-176.69367, 30.71551], facing: 54, frontage_m: 11, depth_m: 106, state: moving }
-      - { t: "1942-06-06T13:30", at: [-176.59791, 30.61869], facing: 129, frontage_m: 11, depth_m: 106, state: moving }
+      - { t: "1942-06-05T13:08", at: [-176.69367, 30.71551], facing: 139, frontage_m: 11, depth_m: 106, state: moving }
+      - { t: "1942-06-06T13:30", at: [-176.59791, 30.61869], facing: 139, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-06T13:37", at: [-176.58521, 30.60967], facing: 146, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-06T13:42", at: [-176.58310, 30.60693], facing: 175, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-06T13:47", at: [-176.58280, 30.60365], facing: 205, frontage_m: 11, depth_m: 106, state: engaged, note: "Hunting I-168 with depth charges (forces.md 2.3, 3)." }
@@ -3383,8 +3383,8 @@ units:
     strength: 210
     track:
       - { t: "1942-06-05T11:54", at: [-174.67050, 30.70412], facing: 270, frontage_m: 11, depth_m: 106, state: moving }
-      - { t: "1942-06-05T16:00", at: [-176.63751, 30.70412], facing: 270, frontage_m: 11, depth_m: 106, state: moving, note: "Joins Yorktown with a salvage party (forces.md 3)." }
-      - { t: "1942-06-06T13:30", at: [-176.55302, 30.61869], facing: 265, frontage_m: 11, depth_m: 106, state: moving }
+      - { t: "1942-06-05T16:00", at: [-176.63751, 30.70412], facing: 139, frontage_m: 11, depth_m: 106, state: moving, note: "Joins Yorktown with a salvage party (forces.md 3)." }
+      - { t: "1942-06-06T13:30", at: [-176.55302, 30.61869], facing: 139, frontage_m: 11, depth_m: 106, state: moving }
       - { t: "1942-06-06T13:42", at: [-176.58985, 30.61605], facing: 238, frontage_m: 11, depth_m: 106, state: engaged }
       - { t: "1942-06-06T14:30", at: [-176.61537, 30.60188], facing: 154, frontage_m: 11, depth_m: 106, state: engaged }
       - { t: "1942-06-06T15:42", at: [-176.59774, 30.57067], facing: 137, frontage_m: 11, depth_m: 106, state: engaged }
@@ -3406,8 +3406,8 @@ units:
       - { t: "1942-06-04T03:30", at: [-175.85000, 27.90428], facing: 346, frontage_m: 11, depth_m: 57, state: moving, note: "At Pearl and Hermes Reef (forces.md 3)." }
       - { t: "1942-06-04T22:06", at: [-175.85000, 27.90428], facing: 346, frontage_m: 11, depth_m: 57, state: moving, note: "Sails for Yorktown (estimate of the hour)." }
       - { t: "1942-06-05T11:35", at: [-176.66884, 30.69941], facing: 346, frontage_m: 11, depth_m: 57, state: moving, note: "Reaches Yorktown (forces.md 3; chronology B88)." }
-      - { t: "1942-06-05T13:08", at: [-176.66851, 30.70146], facing: 346, frontage_m: 11, depth_m: 57, state: moving, note: "Takes her in tow (chronology B88)." }
-      - { t: "1942-06-06T13:36", at: [-176.57236, 30.60424], facing: 352, frontage_m: 11, depth_m: 57, state: moving }
+      - { t: "1942-06-05T13:08", at: [-176.66851, 30.70146], facing: 139, frontage_m: 11, depth_m: 57, state: moving, note: "Takes her in tow (chronology B88)." }
+      - { t: "1942-06-06T13:36", at: [-176.57236, 30.60424], facing: 139, frontage_m: 11, depth_m: 57, state: moving }
       - { t: "1942-06-06T13:50", at: [-176.57300, 30.60835], facing: 51, frontage_m: 11, depth_m: 57, state: moving, note: "Comes back for the salvage party (forces.md 3)." }
       - { t: "1942-06-06T14:30", at: [-176.56287, 30.61542], facing: 51, frontage_m: 11, depth_m: 57, state: moving }
       - { t: "1942-06-07T06:00", at: [-176.55606, 30.60853], facing: 51, frontage_m: 11, depth_m: 57, state: moving }
